@@ -1,5 +1,5 @@
 <ul>
-  <li>[[Meetings Übersicht](Meetings (Übersicht))]
+  <li>[[Meetings (Übersicht)]]
     <ul>
       <li>[2023-05-09: Projektplanung/-ziele](Meeting 2023 05 09: Projektplanung  & -ziele)</li>
       <li>2023-05-02: Projektmanagement-Tools</li>
