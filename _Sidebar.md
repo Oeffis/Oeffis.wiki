@@ -1,4 +1,5 @@
 <ul>
+  <li>[[Home]]</li>
   <li>[[Meetings (Overview)]]
     <ul>
       <li>[[2023 05 09: Project goals (Meeting)]]</li>
