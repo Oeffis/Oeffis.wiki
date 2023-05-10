@@ -3,9 +3,11 @@
 * ...
 
 ## TODOs
-* todo
-* ...
+* [ ] todo ([#<issue number>](/Oeffies/Oeffies/issues/<issue number>))
+* [ ] ...
 
 ***
 ## Notes
+* note
+    * sub note
 * ...
