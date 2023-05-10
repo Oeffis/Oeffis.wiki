@@ -3,8 +3,8 @@
 * capture results in wiki
 
 ## TODOs
-* Scrum-Process proposals
-* specify goals (use cases/focus?)
+* [ ] Scrum-Process proposals
+* [ ] specify goals (use cases/focus?)
 
 ***
 ## Notes
