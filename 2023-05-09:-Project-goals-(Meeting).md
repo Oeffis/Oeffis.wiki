@@ -3,7 +3,7 @@
 * capture results in wiki
 
 ## TODOs
-* [ ] Scrum-Process proposals
+* [ ] Scrum-Process proposals ([#6](/Oeffies/Oeffies/issues/6))
 * [ ] specify goals (use cases/focus?)
 
 ***
