@@ -7,11 +7,11 @@ Ziele:
 
 Nicht funktionale Ziele:
 ------------------------
-A) Intuitive UI/UX (Benutzerumfrage)
-B) Erfahrungen im Projektmanagement / Neue Technologien
-C) Benutzerdatenspaarsarmkeit
+A) Intuitive UI/UX (Benutzerumfrage)<br />
+B) Erfahrungen im Projektmanagement / Neue Technologien<br />
+C) Benutzerdatenspaarsarmkeit<br />
 
 Kann Ziele:
 -----------
-I)  Ticketmanagement: ICE, Tickets kaufen, Preisstufen
+I)  Ticketmanagement: ICE, Tickets kaufen, Preisstufen<br />
 II) Genauere Verspätungsvorhersagen ermitteln | "Heute kommt der Zug um X Minuten mit einer Wahrscheinlichkeit von X% zu spät."
