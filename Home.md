@@ -34,7 +34,7 @@ no Product owner<br />
 Tasks Tracking
 --------------
 - Sprints = Meilstones
-- Lifecycle 
+- Lifecycle<br />
 -------------1. Backlog<br />
 scrum master   (Ready)<br />
 -------------2. Planned <--(in issue)-- |  (A) Priority<br />
