@@ -39,7 +39,7 @@ Tasks Tracking
 (scrum master)   (Ready)<br />
 -------------2. Planned<br />
 --(in issue)--<br />
-(assignee)
+(assignee)<br />
 (A) Priority<br />
 (B) To Do's as Markdown checkboxes<br />
 (C) Estimated effort in hours (fib numbers)<br />
