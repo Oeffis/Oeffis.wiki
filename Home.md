@@ -37,10 +37,10 @@ Tasks Tracking
 - Lifecycle<br />
 -------------1. Backlog<br />
 scrum master   (Ready)<br />
--------------2. Planned <--(in issue)-- |  (A) Priority<br />
-		   			|  (B) To Do's as Markdown checkboxes<br />
-assignee        			|  (C) Estimated effort in hours (fib numbers)<br />
-				   	|  (D) Assignee<br />
+-------------2. Planned <--(in issue)--&nbsp;|  (A) Priority<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (B) To Do's as Markdown checkboxes<br />
+assignee&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (C) Estimated effort in hours (fib numbers)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (D) Assignee<br />
 -------------3. Doing<br />
 assignee, auto<br />
 -------------4. Review<br />
