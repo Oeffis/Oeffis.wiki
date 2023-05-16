@@ -38,7 +38,7 @@ Tasks Tracking
 -------------1. Backlog<br />
 scrum master   (Ready)<br />
 -------------2. Planned <--(in issue)--&nbsp;|  (A) Priority<br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (B) To Do's as Markdown checkboxes<br />
+<pre>               |  (B) To Do's as Markdown checkboxes</pre><br />
 assignee&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (C) Estimated effort in hours (fib numbers)<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|  (D) Assignee<br />
 -------------3. Doing<br />
