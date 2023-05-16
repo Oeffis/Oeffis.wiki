@@ -18,17 +18,17 @@ I)  Ticketmanagement: ICE, Tickets kaufen, Preisstufen<br />
 II) Genauere Verspätungsvorhersagen ermitteln | "Heute kommt der Zug um X Minuten mit einer Wahrscheinlichkeit von X% zu spät."
 
 
-
+## Meeting 16.05.2023
 Work Process
 ------------
-- Scrum:
-sprint: 3 weeks
-weekly: 1 per Week, Tuesday 3 om (online)
-	15 minutes, effictivley 2 per sprint
-sprint Review, Sprint Retro 30 min (in person sometime)
-sprint planning 30 min
-rotating scrum master
-no Product owner
+- Scrum:<br />
+sprint: 3 weeks<br />
+weekly: 1 per Week, Tuesday 3 om (online)<br />
+	15 minutes, effictivley 2 per sprint<br />
+sprint Review, Sprint Retro 30 min (in person sometime)<br />
+sprint planning 30 min<br />
+rotating scrum master<br />
+no Product owner<br />
 
 
 Tasks Tracking
@@ -51,7 +51,6 @@ if possible, issues are moved by auto merged workflows
 - GitHub Flow: 1 main <--(merge)-- n features)
 - Documentation as part of issue
 
-## Meeting 16.05.2023
 Tech Stack
 ----------
 - Frontend: Hybrid App
