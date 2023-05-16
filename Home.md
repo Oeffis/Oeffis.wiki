@@ -35,17 +35,17 @@ Tasks Tracking
 --------------
 - Sprints = Meilstones
 - Lifecycle 
--------------1. Backlog
-scrum master   (Ready)
--------------2. Planned <--(in issue)-- |  (A) Priority
-		   			|  (B) To Do's as Markdown checkboxes
-assignee        			|  (C) Estimated effort in hours (fib numbers)
-				   	|  (D) Assignee
--------------3. Doing
-assignee, auto
--------------4. Review
-merge
--------------5. Done	<-- | estimaed speak time / person)
+-------------1. Backlog<br />
+scrum master   (Ready)<br />
+-------------2. Planned <--(in issue)-- |  (A) Priority<br />
+		   			|  (B) To Do's as Markdown checkboxes<br />
+assignee        			|  (C) Estimated effort in hours (fib numbers)<br />
+				   	|  (D) Assignee<br />
+-------------3. Doing<br />
+assignee, auto<br />
+-------------4. Review<br />
+merge<br />
+-------------5. Done	<-- | estimaed speak time / person)<br />
 if possible, issues are moved by auto merged workflows
 
 - GitHub Flow: 1 main <--(merge)-- n features)
