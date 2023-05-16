@@ -36,17 +36,18 @@ Tasks Tracking
 - Sprints = Meilstones
 - Lifecycle<br />
 -------------1. Backlog<br />
-scrum master   (Ready)<br />
+(scrum master)   (Ready)<br />
 -------------2. Planned<br />
 --(in issue)--<br />
-|  (A) Priority<br />
-|  (B) To Do's as Markdown checkboxes<br />
-|  (C) Estimated effort in hours (fib numbers)<br />
-|  (D) Assignee<br />
+(assignee)
+(A) Priority<br />
+(B) To Do's as Markdown checkboxes<br />
+(C) Estimated effort in hours (fib numbers)<br />
+(D) Assignee<br />
 -------------3. Doing<br />
-assignee, auto<br />
+(assignee, auto)<br />
 -------------4. Review<br />
-merge<br />
+(merge)<br />
 -------------5. Done	<-- | estimaed speak time / person)<br />
 if possible, issues are moved by auto merged workflows
 
