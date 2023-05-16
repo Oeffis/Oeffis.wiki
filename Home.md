@@ -53,11 +53,11 @@ if possible, issues are moved by auto merged workflows
 
 Tech Stack
 ----------
-- Frontend: Hybrid App
-		-> Android
-		-> iOS
-		-> (Web)
-		Framework: React
+- Frontend: Hybrid App<br />
+		-> Android<br />
+		-> iOS<br />
+		-> (Web)<br />
+		Framework: React<br />
 
-- Backend: TypeScript, NodeJS
-	   Framework: Express/NestJS
+- Backend: TypeScript, NodeJS<br />
+	   Framework: Express/NestJS<br />
