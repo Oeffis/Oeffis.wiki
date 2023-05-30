@@ -25,15 +25,15 @@ All time tracking comments **must** follow this format strictly.
 ### Example
 
 ```md
-Time spent so far: 4 hours
+Time spent: 4 hours
 ```
 
 ### General format
 
-Every comment starts with `Time spent so far:`.
+Every comment starts with `Time spent:`.
 
 ```md
-Time spent so far:
+Time spent:
 ```
 
 ### Specifying Time 
@@ -67,23 +67,19 @@ Its possible to mix both formats, but `hours` **must** come first if present. Se
 Comment:
 
 ```md
-Time spent so far: 90 minutes
+Time spent: 90 minutes
 ```
-
-<img width="306" alt="grafik" src="https://github.com/Oeffis/Oeffis/assets/4148404/aa2dda12-0c97-46da-9792-6d815825876d">
 
 ### Time spent: 3.5 hours.
 
 Comment:
 
 ```md
-Time spent so far: 3 hours 30 minutes
+Time spent: 3 hours 30 minutes
 ```
-
-<img width="388" alt="grafik" src="https://github.com/Oeffis/Oeffis/assets/4148404/0443d5cb-09e6-47c8-8585-99e38ba72b74">
 
 ## Automatic processing
 
 ```regex
-Time spent so far: (:?(\d+) hours? (30|0) minutes?)|(:?(\d+) hours?)|(:?(30|0) minutes?)
+Time spent: (:?(\d+) hours? (30|0) minutes?)|(:?(\d+) hours?)|(:?(30|0) minutes?)
 ```
