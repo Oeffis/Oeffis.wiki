@@ -17,6 +17,7 @@ This wiki entry describes show we intend to track our working hours on issues.
 2. Read the issue description to ensure your understanding is correct
 3. Start your work
 4. After finishing or pausing the work, you must comment your consumed time working the issue with the [specified format](#format).
+5. After a few secounds the `Öffis Bot` should react with `+1` to your comment and the board item is updated.
 
 ## Format
 
