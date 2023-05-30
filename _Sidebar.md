@@ -10,7 +10,7 @@
   </li>
   <li>Organisation
     <ul>
-      <li>[[Time-Tracking]]</li>
+      <li>[[Time Tracking]]</li>
     </ul>
   </li>
 </ul>
