@@ -1,1 +1,1 @@
-Home
+General information about our project. (TODO)
