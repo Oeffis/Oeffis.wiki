@@ -2,9 +2,7 @@
 
 * [[Home]]
 
-
 ***
-
 
 **Meetings**
 
@@ -16,10 +14,8 @@
 * [[2023 04 25: Exposé, General Conditions (Meeting)]]
 
 * [[2023 xx xx: Template (Meeting)]]
-    
 
 ***
-
 
 **Organisation**
   
