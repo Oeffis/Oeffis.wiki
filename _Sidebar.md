@@ -4,12 +4,12 @@
 
 # Meetings
 
-**General**
+### General
 
 * [[Meetings (Overview)]]
 * [[2023 xx xx: Template (Meeting)]]
 
-**History**
+### History
 
 * [[2023 05 16: Work Process (Meeting)]]
 * [[2023 05 09: Project goals (Meeting)]]
