@@ -48,6 +48,7 @@ if possible, issues are moved by auto merged workflows
 
 ## TODOs
 * [x] Establish work process and issue tracking ([#6](/Oeffies/Oeffies/issues/6))
+* [x] Establish technology stack ([#5](/Oeffies/Oeffies/issues/5))
 
 ***
 ## Notes
