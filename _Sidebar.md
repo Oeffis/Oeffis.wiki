@@ -4,7 +4,7 @@
 
 ***
 
-**Meetings**
+# Meetings
 
 * [[Meetings (Overview)]]
 
