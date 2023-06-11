@@ -1,5 +1,20 @@
 ## Results/Decisions
-* Project goals (see [[Home]])
+
+### Project goals
+
+**Goals**
+1. Target audience: Individuals with a "Deutschlandticket"
+2. Route planning
+3. Dynamic route adjustment
+4. Determine static delay data | "The train has been late X times in the past 2 weeks."
+
+**Non-functional goals**
+1. Intuitive UI/UX (User survey)
+2. Experience in project management / new technologies
+3. User data privacy
+
+### Further decisions
+
 * capture results in wiki
 
 ## TODOs
