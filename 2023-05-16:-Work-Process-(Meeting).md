@@ -35,6 +35,16 @@ if possible, issues are moved by auto merged workflows
 * GitHub Flow: 1 main <--(merge)-- n features)
 * Documentation as part of issue
 
+### Tech Stack
+* Frontend: Hybrid App<br />
+		-> Android<br />
+		-> iOS<br />
+		-> (Web)<br />
+		Framework: React<br />
+
+* Backend: TypeScript, NodeJS<br />
+	   Framework: Express/NestJS<br />
+
 
 ## TODOs
 * [x] Establish work process and issue tracking ([#6](/Oeffies/Oeffies/issues/6))
