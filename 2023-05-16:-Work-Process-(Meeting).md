@@ -37,11 +37,7 @@ if possible, issues are moved by auto merged workflows
 
 
 ## TODOs
-* [ ] todo ([#<issue number>](/Oeffies/Oeffies/issues/<issue number>))
-* [ ] ...
+* [x] todo ([#6](/Oeffies/Oeffies/issues/6))
 
 ***
 ## Notes
-* note
-    * sub note
-* ...
