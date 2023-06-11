@@ -1,16 +1,15 @@
-<ul>
-  <li>[[Home]]</li>
-  <li>[[Meetings (Overview)]]
-    <ul>
-      <li>[[2023 05 09: Project goals (Meeting)]]</li>
-      <li>[[2023 05 02: Project Management Tools (Meeting)]]</li>
-      <li>[[2023 04 25: Exposé, General Conditions (Meeting)]]</li>
-      <li>[[2023 xx xx: Template (Meeting)]]</li>
-    </ul>
-  </li>
-  <li>Organisation
-    <ul>
-      <li>[[Time Tracking]]</li>
-    </ul>
-  </li>
-</ul>
+**Wiki**
+
+* [[Home]]
+
+**Meetings**
+* [[Meetings (Overview)]]
+
+* [[2023 05 09: Project goals (Meeting)]]
+* [[2023 05 02: Project Management Tools (Meeting)]]
+* [[2023 04 25: Exposé, General Conditions (Meeting)]]
+* [[2023 xx xx: Template (Meeting)]]
+    
+**Organisation**
+  
+* [[Time Tracking]]
