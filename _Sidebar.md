@@ -2,8 +2,6 @@
 
 * [[Home]]
 
-***
-
 # Meetings
 
 **Overview**
@@ -20,8 +18,6 @@
 **Template**
 
 * [[2023 xx xx: Template (Meeting)]]
-
-***
 
 # Organisation
 
