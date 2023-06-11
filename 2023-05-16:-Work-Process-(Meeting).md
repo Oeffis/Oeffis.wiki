@@ -1,6 +1,6 @@
 ## Results/Decisions
 
-## Work Process
+###  Work Process
 
 - Scrum:<br />
 sprint: 3 weeks<br />
@@ -12,7 +12,7 @@ rotating scrum master<br />
 no Product owner<br />
 
 
-## Tasks Tracking
+### Tasks Tracking
 
 * Sprints = Milestones
 * Lifecycle<br />
