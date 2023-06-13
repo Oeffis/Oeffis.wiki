@@ -1,4 +1,4 @@
-**Öffis **is a cutting-edge web application designed to enhance your train travel experience. Our software leverages historical train data, real-time updates, and intelligent algorithms to offer smart route planning and live navigation features.
+**Öffis** is a cutting-edge web application designed to enhance your train travel experience. Our software leverages historical train data, real-time updates, and intelligent algorithms to offer smart route planning and live navigation features.
 
 By integrating with train schedules, we provide users with accurate and up-to-date information about train timings, platform assignments, and potential delays. But that's not all - **Öffis **goes the extra mile by utilizing historical data to predict possible delays and proactively alert users if any disruptions are expected along their journey.
 
