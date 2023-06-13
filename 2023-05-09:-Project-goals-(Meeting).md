@@ -4,7 +4,7 @@
 
 **Goals**
 1. Target audience: Individuals with a "Deutschlandticket"
-2. Route planning
+2. Route planning (https://github.com/Oeffis/Oeffis/milestone/2)
 3. Dynamic route adjustment
 4. Determine static delay data | "The train has been late X times in the past 2 weeks."
 
