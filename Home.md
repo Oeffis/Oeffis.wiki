@@ -13,3 +13,11 @@ During your journey, **Öffis** acts as your reliable companion, providing real-
 Join us on this exciting journey as we redefine train navigation with cutting-edge technology and a commitment to delivering a seamless and efficient travel experience. Explore the Wiki to learn more about **Öffis'** features, implementation details, and how you can utilize this remarkable project.
 
 Let **Öffis** be your trusted guide for stress-free train travel!
+
+# Core functionalities
+
+* Route planning
+* Dynamic route adjustent
+* Smart live navigation
+* Smart delay calculation
+* User preferences
