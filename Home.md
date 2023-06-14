@@ -17,7 +17,7 @@ Let **Öffis** be your trusted guide for stress-free train travel!
 # Core functionalities
 
 * Route planning
-* Dynamic route adjustent
 * Smart live navigation
+* Dynamic route adjustent
 * Smart delay calculation
 * User preferences
