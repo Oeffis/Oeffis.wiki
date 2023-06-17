@@ -11,6 +11,7 @@
 
 ### History
 
+* [[2023 06 13: Sprint Review Project Vision (Meeting)]]
 * [[2023 05 16: Work Process (Meeting)]]
 * [[2023 05 09: Project goals (Meeting)]]
 * [[2023 05 02: Project Management Tools (Meeting)]]
