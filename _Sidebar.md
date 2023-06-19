@@ -1,6 +1,7 @@
 # Wiki
 
 * [[Home]]
+* [[Use cases]]
 
 # Meetings
 
