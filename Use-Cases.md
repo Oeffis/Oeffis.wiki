@@ -15,6 +15,7 @@
 | 1   | Dynamic adjustment to the route because of service disruptions (delays, cancellations, etc.) | &#9744; |
 | 2   | Show recommendations and adjustments based on real time data | &#9744; |
 | 3   | Notification, if a change to the planned route might occur / be needed | &#9744; |
+| ...   | ... | &#9744; |
 
 ### Live-navigation
 
@@ -24,6 +25,7 @@
 | 2   | Show turn by turn directions for the user to follow at any new progress of the route | &#9744; |
 | 3   | Display the correct platform information, when changing trains | &#9744; |
 | 4   | Show adjustments while traveling a route in real time | &#9744; |
+| ...   | ... | &#9744; |
 
 ###  Smart delay calculation
 
@@ -33,6 +35,7 @@
 | 2   | Show alternative route suggestions based on historical train data | &#9744; |
 | 3   | Display insights into the users past witnessed historical delays | &#9744; |
 | 4   | Advise optimal departure times for the less probability of delay | &#9744; |
+| ...   | ... | &#9744; |
 
 ***
 
