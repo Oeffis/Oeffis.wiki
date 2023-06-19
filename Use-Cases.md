@@ -29,7 +29,9 @@
 
 | Nr. | Use Case   | Reviewed? |
 |-----|------------|----------|
-| 1   | Showing the current location of the user relative to their route (allowing to track the train progress) | &#9744; |
+| 1   | Show probabilities of a delay happening (based on historical aswell as past user train data) | &#9744; |
+| 2   | Show alternative route suggestions based on historical train data | &#9744; |
+| 3   | Display insights into the users past witnessed historical delays | &#9744; |
 
 ***
 
