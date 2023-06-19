@@ -32,6 +32,7 @@
 | 1   | Show probabilities of a delay happening (based on historical aswell as past user train data) | &#9744; |
 | 2   | Show alternative route suggestions based on historical train data | &#9744; |
 | 3   | Display insights into the users past witnessed historical delays | &#9744; |
+| 4   | Advise optimal departure times for the less probability of delay | &#9744; |
 
 ***
 
