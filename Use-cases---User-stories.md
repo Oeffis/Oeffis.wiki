@@ -8,7 +8,31 @@
 | 4   | Save trip (route at a specific point of time) | &#9745; |
 | 5   | Save route (start and destination) as favourite | &#9745; |
 
+### Dynamic route adjustment
 
-### Additional info for filling out the tables
+| Nr. | Use Case   | Reviewed? |
+|-----|------------|----------|
+| 1   | Dynamic adjustment to the route because of service disruptions (delays, cancellations, etc.) | &#9744; |
+| 2   | Show recommendations and adjustments based on real time data | &#9744; |
+| 3   | Notification, if a change to the planned route might occur / be needed | &#9744; |
+
+### Live-navigation
+
+| Nr. | Use Case   | Reviewed? |
+|-----|------------|----------|
+| 1   | Showing the current location of the user relative to their route (allowing to track the train progress) | &#9744; |
+| 2   | Show turn by turn directions for the user to follow at any new progress of the route | &#9744; |
+| 3   | Display the correct platform information, when changing trains | &#9744; |
+| 4   | Show adjustments while traveling a route in real time | &#9744; |
+
+###  Smart delay calculation
+
+| Nr. | Use Case   | Reviewed? |
+|-----|------------|----------|
+| 1   | Showing the current location of the user relative to their route (allowing to track the train progress) | &#9744; |
+
+***
+
+### Additional markdown for filling out the tables
 &#9745;
 &#9744;
