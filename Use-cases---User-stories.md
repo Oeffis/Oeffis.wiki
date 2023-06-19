@@ -1,9 +1,5 @@
 ### Route Planning
 
-* 
-* 
-* 
-
 | Nr. | Use Case   | Reviewed? |
 |-----|------------|----------|
 | 1   | Plan route from one location to another | &#9745; |
