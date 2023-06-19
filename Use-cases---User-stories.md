@@ -10,5 +10,5 @@
 
 
 ### Additional info for filling out the tables
-&#9745
-&#9744
+&#9745;
+&#9744;
