@@ -36,6 +36,7 @@
 | 3   | Display insights into the users past witnessed historical delays | &#9744; |
 | 4   | Advise optimal departure times for the less probability of delay | &#9744; |
 | 5   | Adjust result sorting depending on user preferences/filter on delay probabilities | &#9744; |
+| 6   | Show a recommended (non-optimal?) route based on smart delay calculation and user preferences | &#9744; |
 | ...   | ... | &#9744; |
 
 ***
