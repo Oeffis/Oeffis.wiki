@@ -25,7 +25,10 @@
 | 2   | Show turn by turn directions for the user to follow at any new progress of the route | &#9744; |
 | 3   | Display the correct platform information, when changing trains | &#9744; |
 | 4   | Show adjustments while traveling a route in real time | &#9744; |
+| 5   | Automatically detect which train the user is on | &#9744; |
 | ...   | ... | &#9744; |
+
+
 
 ###  Smart delay calculation
 
