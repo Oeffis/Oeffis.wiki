@@ -21,4 +21,4 @@ API
 
 Docker
 * DockerHub
-* Kybernetes
+* Kubernetes
