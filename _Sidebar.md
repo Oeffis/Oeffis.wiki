@@ -2,6 +2,7 @@
 
 * [[Home]]
 * [[Use Cases]]
+* [[Project Architecture]]
 
 # Meetings
 
