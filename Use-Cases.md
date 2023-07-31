@@ -15,7 +15,7 @@
 | 1   | Dynamic adjustment to the route because of service disruptions (delays, cancellations, etc.) | &#9744; |
 | 2   | Show recommendations and adjustments based on real time data | &#9744; |
 | 3   | Notification, if a change to the planned route might occur / be needed | &#9744; |
-| ...   | ... | &#9744; |
+| 4   | Monitor real time data / further status information of the current route | &#9744; |
 
 ### Live-navigation
 
