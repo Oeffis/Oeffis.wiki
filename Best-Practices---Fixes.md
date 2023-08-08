@@ -4,12 +4,10 @@ tbc
 # Fixes
 ## Files with changed line endings are showing up after generate-client (conflict CR/LF - LF)
 
-1. Clear git cache: `git rm -r --cached`
-2. Reset branch (local changes are getting lost!): `git reset --hard HEAD`
-3. Run `npm run generate-client`
-4. Add all changed files (there should only be differences in line endings - undo other changes): `git add .`
-5. All added files should disappear from list of modified files (line ending is no real change)
-6. Re-Run `npm run generate-client` (files should not appear again)
+1. Ensure all unstaged files have changed line endings only (no changes in content)
+2. Stage all files (`git add .`) / try to commit the files
+3. The files should disappear, no commit has been logged
+4. Re-Run `npm run generate-client`, unchanged files should not appear again
 
 ## Import of "@oeffis/vrr_client" not found (in backend)
 
