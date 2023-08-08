@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Use Cases]]
 * [[Project Architecture]]
+* [[Best Practices / Fixes]]
 
 # Meetings
 
