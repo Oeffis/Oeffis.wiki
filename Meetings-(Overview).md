@@ -2,6 +2,8 @@ Overview of Meetings.
 
 | Date         | Topic                                  | Link      | Zeit gebraucht |
 |--------------|----------------------------------------|-----------|------------------|
+| 22.08.2023   | Sprint Review and Planung.             | -         | 1 hour |
+| 01.08.2023   | Sprint Review and Planung.             | -         | 2 hours |
 | 11.07.2023   | Sprint Review and Planung.             | -         | 2 hours |
 | 07.07.2023   | Präsentation Goals                     | [[2023 07 07: Presentation Project Vision (Meeting)]]         | 1 hour |
 | 04.07.2023   | Meeting Präsentation                   | -         | 1 hour |
