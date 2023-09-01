@@ -90,7 +90,7 @@ The E2E tests use the `data-testid` attribute to match UI elements. This is done
 
 The E2E tests use a mock server to requests to the VRR Service. This is done to ensure that the tests are not dependent on the availability of the actual service and to have better control over the responses. The mock server is based on [Mocks-Server](https://www.mocks-server.org/) and is configured in the `e2e/mocks` folder.
 
-The mock server configuration consists of routes and collections. Each route defines in it's own TypeScript file how the mock server responds to requests. A variety of options can be configured, including canned or computed responses, failure status codes, pass-through to the actual service (please don't actually use this) and others. This configuration can also be done for a group of routes that share the same path prefix. The following returns a canned response, which is stored in a separate typescript file for better readability:
+The mock server configuration consists of routes and collections. Each route defines in it's own TypeScript file how the mock server responds to requests. As different responses may be required for different tests, each route can configure multiple variants, each representing one response configuration. A variety of options can be configured, including canned or computed responses, failure status codes, pass-through to the actual service (please don't actually use this) and others. This configuration can also be done for a group of routes that share the same path prefix. The following returns a canned response, which is stored in a separate typescript file for better readability:
 
 ```typescript
 // e2e/mocks/stopFinder/stopFinder.ts
@@ -113,7 +113,7 @@ export default [
 ];
 ```
 
-A collection groups multiple routes together and is defined in the `collections.json` file. To make the mock server use a specific route definition, a collection containing must be selected using the `cy.mocksSetSelection(collection: string)` command. This also means that a variety of definitions can be created for a single route, to match the variety of test cases. The following file shows an example collections file.
+A collection groups multiple routes together and is defined in the `collections.json` file. To make the mock server use a specific route variant configuration, a collection containing must be selected using the `cy.mocksSetSelection(collection: string)` command. The following file shows an example collections file.
 
 ```json
 /* e2e/mocks/collections.json */
