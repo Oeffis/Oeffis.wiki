@@ -4,6 +4,7 @@
 * [[Use Cases]]
 * [[Project Architecture]]
 * [[Best Practices / Fixes]]
+* [[E2E Tests]]
 
 # Meetings
 
