@@ -1,6 +1,6 @@
 Overview of Meetings.
 
-| Date         | Topic                                  | Link      | Zeit gebraucht |
+| Date         | Topic                                  | Link      | Time spent |
 |--------------|----------------------------------------|-----------|------------------|
 | 12.09.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 22.08.2023   | Sprint Review and Planung.             | -         | 1 hour |
