@@ -15,6 +15,7 @@
 
 ### History
 
+* [[2023 09 15: Historic Data Aggregation (Meeting)]]
 * [[2023 07 07: Presentation Project Vision (Meeting)]]
 * [[2023 06 13: Sprint Review Project Vision (Meeting)]]
 * [[2023 05 16: Work Process (Meeting)]]
