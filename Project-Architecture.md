@@ -22,3 +22,9 @@ API
 Docker
 * DockerHub
 * Kubernetes
+
+
+***
+
+
+Documentation about custom types see: [[Custom Types]].
