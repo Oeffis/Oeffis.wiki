@@ -3,6 +3,7 @@
 * [[Home]]
 * [[Use Cases]]
 * [[Project Architecture]]
+    * [[Custom Types]]
 * [[Best Practices / Fixes]]
 * [[E2E Tests]]
 
