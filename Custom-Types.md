@@ -12,7 +12,7 @@ All types are designed based on example structures that were received from VRR's
 
 ### Locations
 
-| Use Case                 | Results count | Id | Name | Type | Coordinates | Parent | Assigned Stops | Special Fields     |
+| Use Case                 | Results count | Id | Name | Type | Coordinates | Parent | Assigned Stops | Fields for Rating  |
 |--------------------------|---------------|----|------|------|-------------|--------|----------------|--------------------|
 | Searching by name        | multiple      | yes| yes  | yes  | yes**       | yes    | no             | matchQuality       |
 | Searching by coordinates | one           | yes| yes  | yes  | yes**       | yes    | yes            | none               |
