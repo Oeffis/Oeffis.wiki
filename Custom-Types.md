@@ -8,10 +8,22 @@ The Backend uses some 3rd party APIs (as of today VRR's API) to query for locati
 
 ## Design of types
 
-All types are designed based on example structures that were received from VRR's API. See attechements for some examples. The analysis below shows which "sub types" for different use cases are differentiated and which fields are always given and which not (only fields that are interesting are being listed).
+All types are designed based on example structures that were received from VRR's API. See attechements for some examples. The analysis below shows which use cases are differentiated and which fields are always given and which not (only fields that are interesting are being listed).
 
 ### Locations
 
+| Use Case                 | Results count | Id | Name | Type | Coordinates | Parent | Assigned Stops | Special Fields     |
+|--------------------------|---------------|----|------|------|-------------|--------|----------------|--------------------|
+| Searching by name        | multiple      | yes| yes  | yes  | yes**       | yes    | no             | matchQuality       |
+| Searching by coordinates | one           | yes| yes  | yes  | yes**       | yes    | yes            | none               |
+| Parents of locations     | one           | no*| yes  | yes  | no          | no***  | no             | none               |
+| Assigned stops           | multiple      | yes| yes  | yes  | yes**       | yes    | no             | Distance, Duration |
+
+\* There are some cases where there actually is an id.
+
+** Always typed as Number.
+
+*** While there could be a chain of parents, such structures never appeared in examples.
 
 
 ### Journeys
