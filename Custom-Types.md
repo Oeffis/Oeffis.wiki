@@ -529,6 +529,1343 @@ Leg (at least one)
   <summary>Example: Journey</summary>
 
   ```
-  
+  {
+  "rating": 0,
+  "isAdditional": false,
+  "interchanges": 1,
+  "legs": [
+    {
+      "duration": 480,
+      "origin": {
+        "isGlobalId": true,
+        "id": "de:05513:5613:91:7",
+        "name": "Gelsenkirchen Hbf",
+        "disassembledName": "7",
+        "type": "platform",
+        "pointType": "TRACK",
+        "coord": [
+          5288910,
+          790718
+        ],
+        "niveau": 2,
+        "parent": {
+          "isGlobalId": true,
+          "id": "de:05513:5613",
+          "name": "Gelsenkirchen Hbf",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:5513000:9",
+            "name": "Gelsenkirchen",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "20005613"
+          },
+          "coord": [
+            5288900,
+            790614
+          ],
+          "niveau": 0
+        },
+        "productClasses": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          10
+        ],
+        "departureTimePlanned": "2023-12-01T11:26:00Z",
+        "departureTimeEstimated": "2023-12-01T11:26:00Z",
+        "properties": {
+          "downloads": [
+            {
+              "type": "RM",
+              "url": "FILELOAD?Filename=nrw_6511BBF70.pdf"
+            },
+            {
+              "type": "SM",
+              "url": "vrr/05613_ge_hbf_1.htm"
+            }
+          ],
+          "AREA_NIVEAU_DIVA": "2",
+          "stoppingPointPlanned": "7",
+          "areaGid": "de:05513:5613:91",
+          "area": "91",
+          "platform": "7",
+          "platformName": "7"
+        }
+      },
+      "destination": {
+        "isGlobalId": true,
+        "id": "de:05562:3644:90:2",
+        "name": "RE Süd Bf",
+        "disassembledName": "2",
+        "type": "platform",
+        "pointType": "TRACK",
+        "coord": [
+          5278475,
+          801016
+        ],
+        "niveau": 0,
+        "parent": {
+          "isGlobalId": true,
+          "id": "de:05562:3644",
+          "name": "RE Süd Bf",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:5562032:12",
+            "name": "Recklinghausen",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "20003644"
+          },
+          "coord": [
+            5278703,
+            800957
+          ],
+          "niveau": 0
+        },
+        "productClasses": [
+          0,
+          1,
+          5
+        ],
+        "arrivalTimePlanned": "2023-12-01T11:34:00Z",
+        "arrivalTimeEstimated": "2023-12-01T11:34:00Z",
+        "properties": {
+          "downloads": [
+            {
+              "type": "RM",
+              "url": "FILELOAD?Filename=nrw_6511BBF71.pdf"
+            }
+          ],
+          "AREA_NIVEAU_DIVA": "0",
+          "stoppingPointPlanned": "2",
+          "areaGid": "de:05562:3644:90",
+          "area": "91",
+          "platform": "2",
+          "platformName": "2"
+        }
+      },
+      "transportation": {
+        "id": "ddb:90E42: :H:j23",
+        "name": "Regionalzug RE42",
+        "disassembledName": "RE42",
+        "number": "RE42",
+        "product": {
+          "id": 8,
+          "class": 13,
+          "name": "Regionalzug",
+          "iconId": 6
+        },
+        "operator": {
+          "code": "DBNW",
+          "id": "8003",
+          "name": "DB Regio AG NRW"
+        },
+        "destination": {
+          "id": "24041000",
+          "name": "Münster (Westf) Hbf",
+          "type": "stop"
+        },
+        "properties": {
+          "trainName": "Niers-Haard-Express",
+          "trainType": "RE",
+          "trainNumber": "10131",
+          "tripCode": 77,
+          "timetablePeriod": "Jahresfahrplan 2023",
+          "lineDisplay": "LINE",
+          "globalId": "de:nrw.de:re42:"
+        }
+      },
+      "hints": [
+        {
+          "content": "Linie RE42: Fahrradmitnahme begrenzt möglich",
+          "providerCode": "FK",
+          "type": "Timetable",
+          "properties": {
+            "subnet": "ddb"
+          }
+        },
+        {
+          "content": "Linie RE42: Fahrzeuggebundene Einstiegshilfe vorhanden",
+          "providerCode": "EH",
+          "type": "Timetable",
+          "properties": {
+            "subnet": "ddb"
+          }
+        },
+        {
+          "content": "Linie RE42: rollstuhltaugliches WC",
+          "providerCode": "OC",
+          "type": "Timetable",
+          "properties": {
+            "subnet": "ddb"
+          }
+        }
+      ],
+      "stopSequence": [
+        {
+          "isGlobalId": true,
+          "id": "de:05513:5613:91:7",
+          "name": "Gelsenkirchen Hbf",
+          "disassembledName": "7",
+          "type": "platform",
+          "pointType": "TRACK",
+          "coord": [
+            5288910,
+            790718
+          ],
+          "niveau": 2,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05513:5613",
+            "name": "Gelsenkirchen Hbf",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5513000:9",
+              "name": "Gelsenkirchen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20005613"
+            },
+            "coord": [
+              5288900,
+              790614
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            0,
+            1,
+            4,
+            5,
+            7,
+            10
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "2",
+            "stoppingPointPlanned": "7",
+            "areaGid": "de:05513:5613:91",
+            "area": "91",
+            "platform": "7",
+            "platformName": "7",
+            "zone": "vrr:260"
+          },
+          "departureTimePlanned": "2023-12-01T11:26:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05916:7590:91:5",
+          "name": "Wanne-Eickel Hbf",
+          "disassembledName": "5",
+          "type": "platform",
+          "pointType": "TRACK",
+          "coord": [
+            5284181,
+            797752
+          ],
+          "niveau": 1,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05916:7590",
+            "name": "Wanne-Eickel Hbf",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5916000:5",
+              "name": "Herne",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20007590"
+            },
+            "coord": [
+              5284190,
+              797691
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            0,
+            1,
+            4,
+            5,
+            7
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "1",
+            "stoppingPointPlanned": "5",
+            "areaGid": "de:05916:7590:91",
+            "area": "91",
+            "platform": "5",
+            "platformName": "5",
+            "zone": "vrr:272"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:30:00Z",
+          "departureTimePlanned": "2023-12-01T11:31:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3644:90:2",
+          "name": "RE Süd Bf",
+          "disassembledName": "2",
+          "type": "platform",
+          "pointType": "TRACK",
+          "coord": [
+            5278475,
+            801016
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3644",
+            "name": "RE Süd Bf",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003644"
+            },
+            "coord": [
+              5278703,
+              800957
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            0,
+            1,
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "2",
+            "areaGid": "de:05562:3644:90",
+            "area": "91",
+            "platform": "2",
+            "platformName": "2",
+            "zone": "vrr:174"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:34:00Z"
+        }
+      ],
+      "footPathInfo": [
+        {
+          "position": "AFTER",
+          "duration": 300
+        }
+      ],
+      "infos": [],
+      "coords": [...],
+      "pathDescriptions": [
+        {
+          "turnDirection": "UNKNOWN",
+          "manoeuvre": "LEAVE",
+          "name": "Ausstieg Zug rechts",
+          "coord": [
+            5278475,
+            801016
+          ],
+          "skyDirection": 0,
+          "duration": 0,
+          "cumDuration": 27,
+          "distance": 0,
+          "cumDistance": 30,
+          "fromCoordsIndex": 0,
+          "toCoordsIndex": 0,
+          "properties": {
+            "INDOOR_TYPE": "PLATFORM_WAY"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "KEEP",
+          "name": "Bahnsteig",
+          "coord": [
+            5278475,
+            801016
+          ],
+          "skyDirection": 184,
+          "duration": 27,
+          "cumDuration": 27,
+          "distance": 30,
+          "cumDistance": 30,
+          "fromCoordsIndex": 0,
+          "toCoordsIndex": 5,
+          "properties": {
+            "INDOOR_TYPE": "PLATFORM_WAY",
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "Außenrampe abwärts zur Ebene -1",
+          "coord": [
+            5278519,
+            801021
+          ],
+          "skyDirection": 183,
+          "duration": 55,
+          "cumDuration": 82,
+          "distance": 61,
+          "cumDistance": 92,
+          "fromCoordsIndex": 5,
+          "toCoordsIndex": 6,
+          "properties": {
+            "FLOOR_LEVEL_CHANGE_DIRECTION": "DOWN",
+            "OUTDOOR_TYPE": "OUTDOOR_RAMP"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "Fußweg im Gebäude",
+          "coord": [
+            5278617,
+            801015
+          ],
+          "skyDirection": 183,
+          "duration": 37,
+          "cumDuration": 120,
+          "distance": 42,
+          "cumDistance": 134,
+          "fromCoordsIndex": 6,
+          "toCoordsIndex": 12,
+          "properties": {
+            "INDOOR_TYPE": "BUILDING_WAY",
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "",
+          "coord": [
+            5278663,
+            800990
+          ],
+          "skyDirection": 272,
+          "duration": 7,
+          "cumDuration": 127,
+          "distance": 8,
+          "cumDistance": 142,
+          "fromCoordsIndex": 12,
+          "toCoordsIndex": 13,
+          "properties": {
+            "OUTDOOR_TYPE": "HIKING_TRAIL",
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "Treppe aufwärts zur Ebene 0",
+          "coord": [
+            5278662,
+            800977
+          ],
+          "skyDirection": 272,
+          "duration": 37,
+          "cumDuration": 164,
+          "distance": 8,
+          "cumDistance": 150,
+          "fromCoordsIndex": 13,
+          "toCoordsIndex": 14,
+          "properties": {
+            "FLOOR_LEVEL_CHANGE_DIRECTION": "UP",
+            "FLOOR_LEVEL_DIFFERENCE": "1",
+            "INDOOR_TYPE": "STAIRS"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "",
+          "coord": [
+            5278662,
+            800964
+          ],
+          "skyDirection": 272,
+          "duration": 5,
+          "cumDuration": 170,
+          "distance": 6,
+          "cumDistance": 156,
+          "fromCoordsIndex": 14,
+          "toCoordsIndex": 15,
+          "properties": {
+            "OUTDOOR_TYPE": "HIKING_TRAIL"
+          }
+        },
+        {
+          "turnDirection": "LEFT",
+          "manoeuvre": "TURN",
+          "name": "Am Südbahnhof",
+          "coord": [
+            5278658,
+            800954
+          ],
+          "skyDirection": 290,
+          "duration": 28,
+          "cumDuration": 199,
+          "distance": 32,
+          "cumDistance": 188,
+          "fromCoordsIndex": 15,
+          "toCoordsIndex": 18,
+          "properties": {
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "RIGHT",
+          "manoeuvre": "TURN",
+          "name": "Hochlarmarkstraße",
+          "coord": [
+            5278709,
+            800953
+          ],
+          "skyDirection": 177,
+          "duration": 66,
+          "cumDuration": 266,
+          "distance": 74,
+          "cumDistance": 263,
+          "fromCoordsIndex": 18,
+          "toCoordsIndex": 24,
+          "properties": {
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "CONTINUE",
+          "name": "Hochlarmarkstraße",
+          "coord": [
+            5278727,
+            800834
+          ],
+          "skyDirection": 262,
+          "duration": 0,
+          "cumDuration": 266,
+          "distance": 1,
+          "cumDistance": 264,
+          "fromCoordsIndex": 24,
+          "toCoordsIndex": 26,
+          "properties": {
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "UNKNOWN",
+          "manoeuvre": "ENTER",
+          "name": "Einstieg Niederflurbus",
+          "coord": [
+            5278716,
+            800830
+          ],
+          "skyDirection": 0,
+          "duration": 0,
+          "cumDuration": 266,
+          "distance": 0,
+          "cumDistance": 264,
+          "fromCoordsIndex": 26,
+          "toCoordsIndex": 26
+        }
+      ],
+      "interchange": {
+        "desc": "Fussweg",
+        "type": 100,
+        "coords": [...]
+      },
+      "fare": {
+        "zones": [
+          {
+            "net": "",
+            "toLeg": 0,
+            "fromLeg": 0,
+            "neutralZone": "",
+            "zones": [],
+            "zonesUnited": [
+              [
+                "26"
+              ],
+              [
+                "27"
+              ],
+              [
+                "17"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "duration": 840,
+      "origin": {
+        "isGlobalId": true,
+        "id": "de:05562:3644:2:02",
+        "name": "RE Süd Bf",
+        "disassembledName": "02",
+        "type": "platform",
+        "coord": [
+          5278716,
+          800830
+        ],
+        "niveau": 0,
+        "parent": {
+          "isGlobalId": true,
+          "id": "de:05562:3644",
+          "name": "RE Süd Bf",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:5562032:12",
+            "name": "Recklinghausen",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "20003644"
+          },
+          "coord": [
+            5278703,
+            800957
+          ],
+          "niveau": 0
+        },
+        "productClasses": [
+          0,
+          1,
+          5
+        ],
+        "departureTimePlanned": "2023-12-01T11:43:00Z",
+        "departureTimeEstimated": "2023-12-01T11:43:00Z",
+        "properties": {
+          "downloads": [
+            {
+              "type": "RM",
+              "url": "FILELOAD?Filename=nrw_6511BBF71.pdf"
+            }
+          ],
+          "AREA_NIVEAU_DIVA": "0",
+          "stoppingPointPlanned": "02",
+          "areaGid": "de:05562:3644:2",
+          "area": "2",
+          "platform": "02",
+          "platformName": "02"
+        }
+      },
+      "destination": {
+        "isGlobalId": true,
+        "id": "de:05562:4982:0:01",
+        "name": "Gelsenkirchener Str",
+        "disassembledName": "01",
+        "type": "platform",
+        "coord": [
+          5275881,
+          795341
+        ],
+        "niveau": 0,
+        "parent": {
+          "isGlobalId": true,
+          "id": "de:05562:4982",
+          "name": "Gelsenkirchener Str",
+          "type": "stop",
+          "parent": {
+            "id": "placeID:5562020:6",
+            "name": "Herten",
+            "type": "locality"
+          },
+          "properties": {
+            "stopId": "20004982"
+          },
+          "coord": [
+            5275911,
+            795331
+          ],
+          "niveau": 0
+        },
+        "productClasses": [
+          5,
+          7
+        ],
+        "arrivalTimePlanned": "2023-12-01T11:57:00Z",
+        "arrivalTimeEstimated": "2023-12-01T11:57:00Z",
+        "properties": {
+          "downloads": [
+            {
+              "type": "RM",
+              "url": "FILELOAD?Filename=nrw_6511BBF72.pdf"
+            }
+          ],
+          "AREA_NIVEAU_DIVA": "0",
+          "stoppingPointPlanned": "01",
+          "areaGid": "de:05562:4982",
+          "area": "0",
+          "platform": "01",
+          "platformName": "01"
+        }
+      },
+      "transportation": {
+        "id": "ves:40210: :H:j23",
+        "name": "Niederflurbus 210",
+        "disassembledName": "210",
+        "number": "210",
+        "description": "RE-Röllinghausen Marderweg - RE-Süd Neue Horizonte - Herten Mitte",
+        "product": {
+          "id": 13,
+          "class": 5,
+          "name": "Niederflurbus",
+          "iconId": 5
+        },
+        "operator": {
+          "code": "VEST",
+          "id": "40",
+          "name": "Vestische"
+        },
+        "destination": {
+          "id": "20003626",
+          "name": "Herten Mitte",
+          "type": "stop"
+        },
+        "properties": {
+          "tripCode": 17,
+          "timetablePeriod": "Jahresfahrplan 2023 (09.01.2023 - 07.01.2024)",
+          "lineDisplay": "LINE"
+        }
+      },
+      "hints": [
+        {
+          "content": "Linie 210: Anschlussgarantie gilt auf allen Linien der Vestischen mo-so/feiertags zwischen 20.00 Uhr und Betriebsende. Infos unter www.vestische.de/anschlussgarantie.",
+          "providerCode": "A",
+          "type": "Timetable",
+          "properties": {
+            "subnet": "ves"
+          }
+        }
+      ],
+      "stopSequence": [
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3644:2:02",
+          "name": "RE Süd Bf",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5278716,
+            800830
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3644",
+            "name": "RE Süd Bf",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003644"
+            },
+            "coord": [
+              5278703,
+              800957
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            0,
+            1,
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:3644:2",
+            "area": "2",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:174"
+          },
+          "departureTimePlanned": "2023-12-01T11:43:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3643:0:02",
+          "name": "Recklinghausen Karlstr.",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5279063,
+            800287
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3643",
+            "name": "Recklinghausen Karlstr.",
+            "disassembledName": "Karlstr",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003643"
+            },
+            "coord": [
+              5279055,
+              800264
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:3643",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:174"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:45:00Z",
+          "departureTimePlanned": "2023-12-01T11:45:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3642:2:02",
+          "name": "Recklinghausen Michaelstr.",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5278758,
+            799889
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3642",
+            "name": "Recklinghausen Michaelstr.",
+            "disassembledName": "Michaelstr",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003642"
+            },
+            "coord": [
+              5278772,
+              799893
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:3642:2",
+            "area": "2",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:174"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:46:00Z",
+          "departureTimePlanned": "2023-12-01T11:46:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3641:0:02",
+          "name": "RE Zeche Recklinghausen II",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5278209,
+            799388
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3641",
+            "name": "RE Zeche Recklinghausen II",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003641"
+            },
+            "coord": [
+              5278227,
+              799385
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:3641",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:174"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:47:00Z",
+          "departureTimePlanned": "2023-12-01T11:47:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3640:0:01",
+          "name": "Recklinghausen Konradstr.",
+          "disassembledName": "01",
+          "type": "platform",
+          "coord": [
+            5277673,
+            799170
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3640",
+            "name": "Recklinghausen Konradstr.",
+            "disassembledName": "Konradstr",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562032:12",
+              "name": "Recklinghausen",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003640"
+            },
+            "coord": [
+              5277699,
+              799175
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "01",
+            "areaGid": "de:05562:3640",
+            "area": "0",
+            "platform": "01",
+            "platformName": "01",
+            "zone": "vrr:174"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:48:00Z",
+          "departureTimePlanned": "2023-12-01T11:48:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3639:0:02",
+          "name": "Herten Neue Horizonte",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5276590,
+            798223
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3639",
+            "name": "Herten Neue Horizonte",
+            "disassembledName": "Neue Horizonte",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003639"
+            },
+            "coord": [
+              5276622,
+              798223
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:3639",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:174|176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:50:00Z",
+          "departureTimePlanned": "2023-12-01T11:50:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4012:0:02",
+          "name": "Herten Industriegebiet",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5276094,
+            797892
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:4012",
+            "name": "Herten Industriegebiet",
+            "disassembledName": "Industriegebiet",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20004012"
+            },
+            "coord": [
+              5276181,
+              797928
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:4012",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:51:00Z",
+          "departureTimePlanned": "2023-12-01T11:51:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4011:0:02",
+          "name": "Herten Autobahn",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5275594,
+            797491
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:4011",
+            "name": "Herten Autobahn",
+            "disassembledName": "Autobahn",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20004011"
+            },
+            "coord": [
+              5275617,
+              797494
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:4011",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:52:00Z",
+          "departureTimePlanned": "2023-12-01T11:52:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:3634:1:01",
+          "name": "Herten Heiliger Dimitrios",
+          "disassembledName": "01",
+          "type": "platform",
+          "coord": [
+            5275426,
+            796766
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:3634",
+            "name": "Herten Heiliger Dimitrios",
+            "disassembledName": "Heiliger Dimitrios",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20003634"
+            },
+            "coord": [
+              5275366,
+              796858
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "01",
+            "areaGid": "de:05562:3634:1",
+            "area": "1",
+            "platform": "01",
+            "platformName": "01",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:53:00Z",
+          "departureTimePlanned": "2023-12-01T11:53:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4181:0:02",
+          "name": "Waldenburger Str",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5275684,
+            796507
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:4181",
+            "name": "Waldenburger Str",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20004181"
+            },
+            "coord": [
+              5275680,
+              796525
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:4181",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:54:00Z",
+          "departureTimePlanned": "2023-12-01T11:54:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4173:0:02",
+          "name": "Herten Adalbertstr.",
+          "disassembledName": "02",
+          "type": "platform",
+          "coord": [
+            5275880,
+            796142
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:4173",
+            "name": "Herten Adalbertstr.",
+            "disassembledName": "Adalbertstr",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20004173"
+            },
+            "coord": [
+              5275893,
+              796135
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "02",
+            "areaGid": "de:05562:4173",
+            "area": "0",
+            "platform": "02",
+            "platformName": "02",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:55:00Z",
+          "departureTimePlanned": "2023-12-01T11:55:00Z"
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4982:0:01",
+          "name": "Gelsenkirchener Str",
+          "disassembledName": "01",
+          "type": "platform",
+          "coord": [
+            5275881,
+            795341
+          ],
+          "niveau": 0,
+          "parent": {
+            "isGlobalId": true,
+            "id": "de:05562:4982",
+            "name": "Gelsenkirchener Str",
+            "type": "stop",
+            "parent": {
+              "id": "placeID:5562020:6",
+              "name": "Herten",
+              "type": "locality"
+            },
+            "properties": {
+              "stopId": "20004982"
+            },
+            "coord": [
+              5275911,
+              795331
+            ],
+            "niveau": 0
+          },
+          "productClasses": [
+            5,
+            7
+          ],
+          "properties": {
+            "AREA_NIVEAU_DIVA": "0",
+            "stoppingPointPlanned": "01",
+            "areaGid": "de:05562:4982",
+            "area": "0",
+            "platform": "01",
+            "platformName": "01",
+            "zone": "vrr:176"
+          },
+          "arrivalTimePlanned": "2023-12-01T11:57:00Z"
+        }
+      ],
+      "infos": [],
+      "coords": [...],
+      "fare": {
+        "zones": [
+          {
+            "net": "",
+            "toLeg": 1,
+            "fromLeg": 1,
+            "neutralZone": "",
+            "zones": [],
+            "zonesUnited": [
+              [
+                "17"
+              ]
+            ]
+          }
+        ]
+      },
+      "properties": {
+        "vehicleAccess": [
+          "999|0|0|0|0"
+        ],
+        "PlanWheelChairAccess": "1"
+      }
+    }
+  ],
+  "fare": {
+    "zones": [
+      {
+        "net": "vrr",
+        "toLeg": 1,
+        "fromLeg": 0,
+        "neutralZone": "",
+        "zones": [
+          [
+            "260"
+          ],
+          [
+            "272"
+          ],
+          [
+            "270"
+          ],
+          [
+            "174"
+          ],
+          [
+            "176"
+          ]
+        ],
+        "zonesUnited": [
+          [
+            "26"
+          ],
+          [
+            "27"
+          ],
+          [
+            "17"
+          ]
+        ]
+      }
+    ]
+  },
+  "daysOfService": {
+    "rvb": "000000003EF800005FBF7EFD0003E7CF1E0EFD006FDFA0003DFBF7EE000001FB00000000"
+  }
+}
   ```
 </details>
