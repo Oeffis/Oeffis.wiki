@@ -526,7 +526,7 @@ Leg (at least one)
 * Always typed as Number.
 
 <details>
-  <summary>Example: Journey</summary>
+  <summary>Example: Simple Journey</summary>
 
   ```
   {
