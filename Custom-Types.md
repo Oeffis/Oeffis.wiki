@@ -490,3 +490,45 @@ All types are designed based on example structures that were received from VRR's
 
 
 ### Journeys
+
+```
+Journey (multiple)
+  |
+  |--- interchanges <number>
+  |--- legs <Leg>
+
+Leg (at least one)
+  |
+  |--- duration <number>
+  |--- origin <JourneyLocationElement>
+  |--- destination <JourneyLocationElement>
+  |--- transportation <Transportation>
+  |--- hints <Info[]>
+  |--- infos <Info[]>
+  |--- footPathInfo* <Array<FootPathInfoClass>> [optional -> sometimes without interchange or transportation type === footpath]
+  |--- pathDescriptions** <PathDescriptionClass[]> [optional -> only if transportation type === footpath or interchange included]
+  |--- coords*** <Array<number>>
+  |--- interchange <Interchange> [optional]
+  |--- stopSequence <JourneyLocationElement[]>
+
+ ??? |--- distance <number> ??? [never used in examples]
+```
+
+* Always typed as FootPathInfoClass
+** Always typed as PathDescriptionClass
+*** Always typed as Number.
+
+| Use Case                 | count         | Id | Name | Type | Coordinates | Parent | Special Fields                               |
+|--------------------------|---------------|----|------|------|-------------|--------|----------------------------------------------|
+| Origin Location          | one           | yes| yes  | yes  | yes*        | yes    | departureTimePlanned, departureTimeEstimated |
+| Destination Location     | one           | yes| yes  | yes  | yes*        | yes    | arrivalTimePlanned, arrivalTimeEstimated     |
+
+* Always typed as Number.
+
+<details>
+  <summary>Example: Journey</summary>
+
+  ```
+  
+  ```
+</details>
