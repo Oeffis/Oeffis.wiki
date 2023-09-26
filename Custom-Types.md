@@ -501,14 +501,14 @@ Journey (multiple)
 
 Leg (at least one)
   |
-  |--- duration <number>
- !!! |--- distance <number> !!! [never used in examples]
+  |--- duration <number> [in secs]
+  |--- distance <number> [never used in examples]
   |--- origin <JourneyLocationElement>
   |--- destination <JourneyLocationElement>
   |
   |--- transportation <Transportation>
-  |--- hints <Info[]>
-  |--- infos <Info[]>
+  |--- hints <Info[]> [general information about transportation on this leg, sometimes missing]
+  |--- infos <Info[]> [information like restrictions regarding specific journey/leg]
   |--- footPathInfo* <Array<FootPathInfoClass>> [optional -> sometimes without interchange or transportation type === footpath]
   |--- pathDescriptions** <PathDescriptionClass[]> [optional -> only if transportation type === footpath or interchange included]
   |--- interchange <Interchange> [optional]
@@ -533,6 +533,46 @@ Transportation
   |--- product <Product> [only relevant to determine if footpath]
   |--- operator <OperatorObject>
 
+Info
+  |
+  |--- content <string> [can contain html formatting]
+  |--- priority <string> ["veryHigh", "normal"]
+  |--- urlText <string>
+  |--- url <string> [links to text identical to content]
+  |--- title <string>
+  |--- subtitle <string> [can be identical to title]
+  |--- additionalText <string>
+  |--- properties <InfoProperties> [includes Date from-to, sometimes additional links]
+
+FootPathInfoClass
+  |
+  |--- duration <number> [in secs]
+  |--- position <Position> [time-wise]
+  |--- footPathElem <FootPathElemObject[]> [not always present]
+
+FootPathElemObject
+  |
+  |--- type <FootPathElemType>
+  |--- levelFrom <number>
+  |--- levelTo <number>
+  |--- origin <FluffyJourneyLocation> [id, type, coords]
+  |--- destination <PurpleJourneyLocation> [id, type, coords]
+
+PathDescriptionClass
+  |
+  |--- manoeuvre <Manoeuvre>
+  |--- turnDirection <TurnDirection>
+  |--- name <string> [sometimes empty]
+  |--- duration <number> [in secs, can be 0]
+  |--- distance <number> [in meters, can be 0]
+  |--- coord <Array<number>> [position of specific manoeuvre]
+  |--- fromCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
+  |--- toCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
+
+Interchange
+  |
+  |--- desc <string> [no example other than "Fussweg"]
+  |--- coords <Array<Array<number>>>
 ```
 
 \* Always typed as FootPathInfoClass.
@@ -564,6 +604,17 @@ Transportation
 \* There are some cases this field is missing without any particular reason.
 
 ** Id of destination location is not global (not matching with typical location ids from location search).
+
+#### Info use cases
+
+| Use Case | content | priority | url | urlText | title | subtitle | additionalText | properties |
+|----------|---------|----------|-----|---------|-------|----------|----------------|------------|
+| hint     | yes     | no       | no  | no      | no    | no       | no             | no         |
+| info     | yes*    | yes      | yes | yes**   | yes   | yes      | yes            | yes        |
+
+\* Can contain html formatting.
+
+** Can be empty string.
 
 <details>
   <summary>Example: Simple Journey</summary>
