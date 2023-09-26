@@ -2,9 +2,6 @@
 
 <img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/6c0d6314-f77d-41d4-abed-b1a440c4f398">
 
-
-
-
 Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sich das Burger Menu und das App Logo. Darunter beginnt der eigentliche Routenplaner. 
 
 Es gibt eine Map die zunächst noch keine Punkte auf der Karte anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
@@ -19,10 +16,8 @@ Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer gerad
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/436ecfe0-00e0-4c6b-9fb3-7b9956a828a3">
 
-<p>&nbsp;</p>
