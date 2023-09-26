@@ -10,6 +10,12 @@ Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielo
 
 Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer geraden Linie verbunden. Erst dann ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet. 
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
 
