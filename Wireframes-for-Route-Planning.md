@@ -6,9 +6,9 @@ Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sic
 
 Es gibt eine Map die zunächst noch keine Punkte auf der Karte anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
 
-Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielort. Als Startort kann der aktuelle Standort des Benutzers gewählt werden. Dann wird dieser auf der Karte angezeigt. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/_new#modal). 
+Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielort. Als Startort kann der aktuelle Standort des Benutzers gewählt werden. Dann wird dieser auf der Karte angezeigt. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). 
 
-Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer geraden Linie verbunden. Erst dann ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/_new#available-routes) angezeigt. 
+Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer geraden Linie verbunden. Erst dann ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. 
 
 TODO: Auf Englisch umschreiben
 
