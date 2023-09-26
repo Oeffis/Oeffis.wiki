@@ -14,8 +14,6 @@ Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer gerad
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
 
