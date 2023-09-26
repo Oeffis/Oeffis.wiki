@@ -491,6 +491,8 @@ All types are designed based on example structures that were received from VRR's
 
 ### Journeys
 
+#### Types Overview
+
 ```
 Journey (multiple)
   |
@@ -500,30 +502,44 @@ Journey (multiple)
 Leg (at least one)
   |
   |--- duration <number>
+ !!! |--- distance <number> !!! [never used in examples]
   |--- origin <JourneyLocationElement>
   |--- destination <JourneyLocationElement>
+  |
   |--- transportation <Transportation>
   |--- hints <Info[]>
   |--- infos <Info[]>
   |--- footPathInfo* <Array<FootPathInfoClass>> [optional -> sometimes without interchange or transportation type === footpath]
   |--- pathDescriptions** <PathDescriptionClass[]> [optional -> only if transportation type === footpath or interchange included]
-  |--- coords*** <Array<number>>
   |--- interchange <Interchange> [optional]
+  |--- coords*** <Array<number>>
   |--- stopSequence <JourneyLocationElement[]>
 
- ??? |--- distance <number> ??? [never used in examples]
+JourneyLocationElement
+  |
+  |--- ...Location****
+  |--- arrivalTimePlanned <string>
+  |--- arrivalTimeEstimated <string>
+  |--- departureTimePlanned <string>
+  |--- departureTimeEstimated <string>
+
 ```
 
-* Always typed as FootPathInfoClass
-** Always typed as PathDescriptionClass
+* Always typed as FootPathInfoClass.
+** Always typed as PathDescriptionClass.
 *** Always typed as Number.
+**** Mostly includes multiple parents.
 
-| Use Case                 | count         | Id | Name | Type | Coordinates | Parent | Special Fields                               |
-|--------------------------|---------------|----|------|------|-------------|--------|----------------------------------------------|
-| Origin Location          | one           | yes| yes  | yes  | yes*        | yes    | departureTimePlanned, departureTimeEstimated |
-| Destination Location     | one           | yes| yes  | yes  | yes*        | yes    | arrivalTimePlanned, arrivalTimeEstimated     |
+#### JourneyLocationElement use cases
 
-* Always typed as Number.
+| Use Case                   | arrivalTimePlanned | arrivalTimeEstimated | departureTimePlanned | departureTimeEstimated |
+|----------------------------|--------------------|----------------------|----------------------|------------------------|
+| Leg Origin                 | no                 | no                   | yes                  | yes                    |
+| Leg Destination            | yes                | yes                  | no                   | no                     | 
+| Stop Sequence Origin       | no                 | no                   | yes                  | no                     |
+| Stop Sequence Intermediate | yes                | no                   | yes                  | no                     |
+| Stop Sequence Destination  | yes                | no                   | no                   | no                     |
+
 
 <details>
   <summary>Example: Simple Journey</summary>
