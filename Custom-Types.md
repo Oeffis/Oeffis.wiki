@@ -523,6 +523,16 @@ JourneyLocationElement
   |--- departureTimePlanned <string>
   |--- departureTimeEstimated <string>
 
+Transportation
+  |
+  |--- id <string>
+  |--- name <string>
+  |--- disassembledName <string>
+  |--- number <string> [identical to disassembledName, but always present]
+  |--- destination <Location>
+  |--- product <Product> [only relevant to determine if footpath]
+  |--- operator <OperatorObject>
+
 ```
 
 \* Always typed as FootPathInfoClass.
@@ -543,6 +553,17 @@ JourneyLocationElement
 | Stop Sequence Intermediate | yes                | no                   | yes                  | no                     |
 | Stop Sequence Destination  | yes                | no                   | no                   | no                     |
 
+#### Transportation use cases / products
+
+| Use Case / "product"           | id | name | disassembledName | number | destination | operator |
+|--------------------------------|----|------|------------------|--------|-------------|----------|
+| Typical vehicle (Bus, RE, ...) | yes| yes  | yes*             | yes    | yes**       | yes*     |
+| "footpath"                     | no | no   | no               | no     | no          | no       |
+| "gesicherter Anschluss"        | no | no   | no               | no     | no          | no       |
+
+\* There are some cases this field is missing without any particular reason.
+
+** Id of destination location is not global (not matching with typical location ids from location search).
 
 <details>
   <summary>Example: Simple Journey</summary>
