@@ -16,14 +16,14 @@ All types are designed based on example structures that were received from VRR's
 |--------------------------|---------------|----|------|------|-------------|--------|----------------|--------------------|
 | Searching by name        | multiple      | yes| yes  | yes  | yes**       | yes    | no             | matchQuality       |
 | Searching by coordinates | one           | yes| yes  | yes  | yes**       | yes    | yes            | none               |
-| Parents of locations     | one           | no*| yes  | yes  | no          | no***  | no             | none               |
+| Parents of locations     | one           | no*| yes  | yes  | no          | yes*** | no             | none               |
 | Assigned stops           | multiple      | yes| yes  | yes  | yes**       | yes    | no             | Distance, Duration |
 
 \* There are some cases where there actually is an id.
 
 ** Always typed as Number.
 
-*** While there could be a chain of parents, such structures never appeared in examples.
+*** While there could be a chain of parents, such structures never appeared in location examples (but needed for Journeys).
 
 <details>
   <summary>Example: Searching for name</summary>
@@ -525,9 +525,12 @@ JourneyLocationElement
 
 ```
 
-* Always typed as FootPathInfoClass.
+\* Always typed as FootPathInfoClass.
+
 ** Always typed as PathDescriptionClass.
+
 *** Always typed as Number.
+
 **** Mostly includes multiple parents.
 
 #### JourneyLocationElement use cases
