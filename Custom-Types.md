@@ -1984,7 +1984,6 @@ PathDescriptionClass
       "pointType": "TRACK",
       "departureTimePlanned": "2023-12-01T11:26:00Z",
       "departureTimeEstimated": "2023-12-01T11:26:00Z",
-
       ...      
     },
     "destination": {
@@ -1996,6 +1995,7 @@ PathDescriptionClass
       "pointType": "TRACK",
       "arrivalTimePlanned": "2023-12-01T11:34:00Z",
       "arrivalTimeEstimated": "2023-12-01T11:34:00Z",
+    ...
     },
     "transportation": {
       "id": "ddb:90E42: :H:j23",
@@ -2006,10 +2006,8 @@ PathDescriptionClass
         "id": "24041000",
         "name": "Münster (Westf) Hbf",
         "type": "stop"
-      },
-      
+      },      
       ...
-
     },
     "footPathInfo": [
       {
@@ -2017,8 +2015,6 @@ PathDescriptionClass
         "duration": 300
       }
     ],
-    "infos": [],
-    "coords": [...],
     "pathDescriptions": [
       {
         "turnDirection": "UNKNOWN",
@@ -2238,6 +2234,281 @@ PathDescriptionClass
       "type": 100,
       "coords": [...]
     },
+    ...
   }
+  ```
+</details>
+
+<details>
+  <summary>Example: Simplified footpath Leg</summary>
+
+  ```
+{
+      "duration": 240,
+      "origin": {
+        "isGlobalId": true,
+        "id": "de:05562:4252:1:01",
+        "name": "GLA Zweckel Mitte/Bf",
+        "disassembledName": "01",
+        "type": "platform",
+        "departureTimePlanned": "2023-12-01T11:33:00Z",
+        "departureTimeEstimated": "2023-12-01T11:33:00Z",
+        ...
+      },
+      "destination": {
+        "isGlobalId": true,
+        "id": "de:05562:4196:90:1",
+        "name": "Gladbeck-Zweckel Bf",
+        "disassembledName": "1",
+        "type": "platform",
+        "pointType": "TRACK",
+        "arrivalTimePlanned": "2023-12-01T11:37:00Z",
+        "arrivalTimeEstimated": "2023-12-01T11:37:00Z",
+        ...
+      },
+      "transportation": {
+        "product": {
+          "class": 99,
+          "name": "footpath",
+          "iconId": 99
+        },
+        "properties": {
+          "tripCode": 0,
+          "lineDisplay": "LINE"
+        }
+      },
+      "stopSequence": [
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4252:1:01",
+          "name": "GLA Zweckel Mitte/Bf",
+          "disassembledName": "Zweckel Mitte/Bf",
+          "type": "platform",
+          "departureTimePlanned": "2023-12-01T11:33:00Z",
+          ...
+        },
+        {
+          "isGlobalId": true,
+          "id": "de:05562:4196:90:1",
+          "name": "Gladbeck-Zweckel Bf",
+          "disassembledName": "Zweckel Bf",
+          "type": "platform",
+          "arrivalTimePlanned": "2023-12-01T11:37:00Z",
+          ...
+        }
+      ],
+      "footPathInfo": [
+        {
+          "position": "IDEST",
+          "duration": 240,
+          "footPathElem": [
+            {
+              "description": "",
+              "type": "LEVEL",
+              "levelFrom": 0,
+              "levelTo": 0,
+              "level": "LEVEL",
+              "origin": {
+                "id": "de:05562:4252",
+                "isGlobalId": true,
+                "type": "stop",
+                "coord": [
+                  5273357,
+                  777769
+                ],
+                "properties": {
+                  "area": 1,
+                  "platform": 0,
+                  "georef": "1000551939:33:MRCV:100"
+                }
+              },
+              "destination": {
+                "id": "de:05562:4196",
+                "isGlobalId": true,
+                "type": "stop",
+                "coord": [
+                  5273523,
+                  777512
+                ],
+                "properties": {
+                  "area": 60,
+                  "platform": 0,
+                  "georef": "320836055:2:MRCV:100"
+                }
+              }
+            },
+            {
+              "description": "",
+              "type": "STAIRS",
+              "levelFrom": 0,
+              "levelTo": -1,
+              "level": "DOWN",
+              "origin": {
+                "id": "de:05562:4196",
+                "isGlobalId": true,
+                "type": "stop",
+                "coord": [
+                  5273523,
+                  777512
+                ],
+                "properties": {
+                  "area": 60,
+                  "platform": 0,
+                  "georef": "320836055:2:MRCV:100"
+                }
+              },
+              "destination": {
+                "id": "de:05562:4196",
+                "isGlobalId": true,
+                "type": "stop",
+                "coord": [
+                  5273645,
+                  777515
+                ],
+                "properties": {
+                  "area": 90,
+                  "platform": 0,
+                  "georef": "1002272441:85:MRCV:100"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "pathDescriptions": [
+        {
+          "turnDirection": "UNKNOWN",
+          "manoeuvre": "LEAVE",
+          "name": "Ausstieg Niederflurbus rechts",
+          "coord": [
+            5273346,
+            777759
+          ],
+          "skyDirection": 0,
+          "duration": 0,
+          "cumDuration": 129,
+          "distance": 0,
+          "cumDistance": 143,
+          "fromCoordsIndex": 0,
+          "toCoordsIndex": 0
+        },
+        {
+          "turnDirection": "STRAIGHT",
+          "manoeuvre": "KEEP",
+          "name": "Dorstener Straße",
+          "coord": [
+            5273346,
+            777759
+          ],
+          "skyDirection": 229,
+          "duration": 129,
+          "cumDuration": 129,
+          "distance": 143,
+          "cumDistance": 143,
+          "fromCoordsIndex": 0,
+          "toCoordsIndex": 9,
+          "properties": {
+            "TRACK_ILLUMINATED": "true"
+          }
+        },
+        {
+          "turnDirection": "RIGHT",
+          "manoeuvre": "TURN",
+          "name": "Feldhauser Straße/Beethovenstraße",
+          "coord": [
+            5273496,
+            777584
+          ],
+          "skyDirection": 212,
+          "duration": 48,
+          "cumDuration": 177,
+          "distance": 53,
+          "cumDistance": 197,
+          "fromCoordsIndex": 9,
+          "toCoordsIndex": 16
+        },
+        {
+          "turnDirection": "LEFT",
+          "manoeuvre": "TURN",
+          "name": "",
+          "coord": [
+            5273522,
+            777515
+          ],
+          "skyDirection": 255,
+          "duration": 13,
+          "cumDuration": 190,
+          "distance": 14,
+          "cumDistance": 212,
+          "fromCoordsIndex": 16,
+          "toCoordsIndex": 17,
+          "properties": {
+            "FLOOR_LEVEL_CHANGE_DIRECTION": "UP",
+            "OUTDOOR_TYPE": "HIKING_TRAIL"
+          }
+        },
+        {
+          "turnDirection": "RIGHT",
+          "manoeuvre": "TURN",
+          "name": "Außentreppe abwärts zur Ebene 0",
+          "coord": [
+            5273546,
+            777513
+          ],
+          "skyDirection": 185,
+          "duration": 9,
+          "cumDuration": 200,
+          "distance": 10,
+          "cumDistance": 223,
+          "fromCoordsIndex": 17,
+          "toCoordsIndex": 19,
+          "properties": {
+            "FLOOR_LEVEL_CHANGE_DIRECTION": "DOWN",
+            "FLOOR_LEVEL_DIFFERENCE": "-1",
+            "OUTDOOR_TYPE": "OUTDOOR_STAIRS"
+          }
+        },
+        {
+          "turnDirection": "LEFT",
+          "manoeuvre": "TURN",
+          "name": "Bahnsteig",
+          "coord": [
+            5273549,
+            777496
+          ],
+          "skyDirection": 164,
+          "duration": 59,
+          "cumDuration": 260,
+          "distance": 66,
+          "cumDistance": 289,
+          "fromCoordsIndex": 19,
+          "toCoordsIndex": 23,
+          "properties": {
+            "INDOOR_TYPE": "PLATFORM_WAY",
+            "OUTDOOR_TYPE": "PLATFORM_WAY"
+          }
+        },
+        {
+          "turnDirection": "UNKNOWN",
+          "manoeuvre": "ENTER",
+          "name": "Einstieg Zug",
+          "coord": [
+            5273608,
+            777507
+          ],
+          "skyDirection": 0,
+          "duration": 0,
+          "cumDuration": 260,
+          "distance": 0,
+          "cumDistance": 289,
+          "fromCoordsIndex": 23,
+          "toCoordsIndex": 24,
+          "properties": {
+            "INDOOR_TYPE": "PLATFORM_WAY",
+            "OUTDOOR_TYPE": "PLATFORM_WAY"
+          }
+        }
+      ]
+    }
   ```
 </details>
