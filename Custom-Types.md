@@ -501,12 +501,12 @@ Journey (multiple)
 
 Leg (at least one)
   |
-  |--- duration <number> [in secs]
-  |--- distance <number> [never used in examples]
   |--- origin <JourneyLocationElement>
   |--- destination <JourneyLocationElement>
-  |
   |--- transportation <Transportation>
+  |
+  |--- duration <number> [in secs]
+  |--- distance <number> [never used in examples]
   |--- hints <Info[]> [general information about transportation on this leg, sometimes missing]
   |--- infos <Info[]> [information like restrictions regarding specific journey/leg]
   |--- footpath <Footpath> [optional]
