@@ -509,15 +509,14 @@ Leg (at least one)
   |--- transportation <Transportation>
   |--- hints <Info[]> [general information about transportation on this leg, sometimes missing]
   |--- infos <Info[]> [information like restrictions regarding specific journey/leg]
-  |--- footPathInfo* <Array<FootPathInfoClass>> [optional -> sometimes without interchange or transportation type === footpath]
-  |--- pathDescriptions** <PathDescriptionClass[]> [optional -> only if transportation type === footpath or interchange included]
+  |--- footpath <Footpath> [optional]
   |--- interchange <Interchange> [optional]
-  |--- coords*** <Array<number>>
+  |--- coords* <Array<number>>
   |--- stopSequence <JourneyLocationElement[]>
 
 JourneyLocationElement
   |
-  |--- ...Location****
+  |--- ...Location**
   |--- arrivalTimePlanned <string>
   |--- arrivalTimeEstimated <string>
   |--- departureTimePlanned <string>
@@ -544,44 +543,15 @@ Info
   |--- additionalText <string>
   |--- properties <InfoProperties> [includes Date from-to, sometimes additional links]
 
-FootPathInfoClass
-  |
-  |--- duration <number> [in secs]
-  |--- position <Position> [time-wise]
-  |--- footPathElem <FootPathElemObject[]> [not always present]
-
-FootPathElemObject
-  |
-  |--- type <FootPathElemType>
-  |--- levelFrom <number>
-  |--- levelTo <number>
-  |--- origin <FluffyJourneyLocation> [id, type, coords]
-  |--- destination <PurpleJourneyLocation> [id, type, coords]
-
-PathDescriptionClass
-  |
-  |--- manoeuvre <Manoeuvre>
-  |--- turnDirection <TurnDirection>
-  |--- name <string> [sometimes empty]
-  |--- duration <number> [in secs, can be 0]
-  |--- distance <number> [in meters, can be 0]
-  |--- coord <Array<number>> [position of specific manoeuvre]
-  |--- fromCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
-  |--- toCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
-
 Interchange
   |
   |--- desc <string> [no example other than "Fussweg"]
   |--- coords <Array<Array<number>>>
 ```
 
-\* Always typed as FootPathInfoClass.
+\* Always typed as Number.
 
-** Always typed as PathDescriptionClass.
-
-*** Always typed as Number.
-
-**** Mostly includes multiple parents.
+** Mostly includes multiple parents.
 
 #### JourneyLocationElement use cases
 
@@ -1958,5 +1928,316 @@ Interchange
     "rvb": "000000003EF800005FBF7EFD0003E7CF1E0EFD006FDFA0003DFBF7EE000001FB00000000"
   }
 }
+  ```
+</details>
+
+#### FootPath information
+
+```
+Footpath (loose collection)
+  |
+  |--- footPathInfo* <Array<FootPathInfoClass>> [optional -> sometimes without interchange or transportation type === footpath]
+  |--- pathDescriptions** <PathDescriptionClass[]> [optional -> only if transportation type === footpath or interchange included]
+
+FootPathInfoClass
+  |
+  |--- duration <number> [in secs]
+  |--- position <Position> [time-wise]
+  |--- footPathElem <FootPathElemObject[]> [not always present]
+
+FootPathElemObject
+  |
+  |--- type <FootPathElemType>
+  |--- levelFrom <number>
+  |--- levelTo <number>
+  |--- origin <FluffyJourneyLocation> [id, type, coords]
+  |--- destination <PurpleJourneyLocation> [id, type, coords]
+
+PathDescriptionClass
+  |
+  |--- manoeuvre <Manoeuvre>
+  |--- turnDirection <TurnDirection>
+  |--- name <string> [sometimes empty]
+  |--- duration <number> [in secs, can be 0]
+  |--- distance <number> [in meters, can be 0]
+  |--- coord <Array<number>> [position of specific manoeuvre]
+  |--- fromCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
+  |--- toCoordsIndex <number> [related to interchange coords or general coords if transportation === footpath]
+```
+
+\* Always typed as FootPathInfoClass.
+
+** Always typed as PathDescriptionClass.
+
+<details>
+  <summary>Example: Simplified Leg with footpath interchange</summary>
+
+  ```
+  {
+    "duration": 480,
+    "origin": {
+      "isGlobalId": true,
+      "id": "de:05513:5613:91:7",
+      "name": "Gelsenkirchen Hbf",
+      "disassembledName": "7",
+      "type": "platform",
+      "pointType": "TRACK",
+      "departureTimePlanned": "2023-12-01T11:26:00Z",
+      "departureTimeEstimated": "2023-12-01T11:26:00Z",
+
+      ...      
+    },
+    "destination": {
+      "isGlobalId": true,
+      "id": "de:05562:3644:90:2",
+      "name": "RE Süd Bf",
+      "disassembledName": "2",
+      "type": "platform",
+      "pointType": "TRACK",
+      "arrivalTimePlanned": "2023-12-01T11:34:00Z",
+      "arrivalTimeEstimated": "2023-12-01T11:34:00Z",
+    },
+    "transportation": {
+      "id": "ddb:90E42: :H:j23",
+      "name": "Regionalzug RE42",
+      "disassembledName": "RE42",
+      "number": "RE42",
+      "destination": {
+        "id": "24041000",
+        "name": "Münster (Westf) Hbf",
+        "type": "stop"
+      },
+      
+      ...
+
+    },
+    "footPathInfo": [
+      {
+        "position": "AFTER",
+        "duration": 300
+      }
+    ],
+    "infos": [],
+    "coords": [...],
+    "pathDescriptions": [
+      {
+        "turnDirection": "UNKNOWN",
+        "manoeuvre": "LEAVE",
+        "name": "Ausstieg Zug rechts",
+        "coord": [
+          5278475,
+          801016
+        ],
+        "skyDirection": 0,
+        "duration": 0,
+        "cumDuration": 27,
+        "distance": 0,
+        "cumDistance": 30,
+        "fromCoordsIndex": 0,
+        "toCoordsIndex": 0,
+        "properties": {
+          "INDOOR_TYPE": "PLATFORM_WAY"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "KEEP",
+        "name": "Bahnsteig",
+        "coord": [
+          5278475,
+          801016
+        ],
+        "skyDirection": 184,
+        "duration": 27,
+        "cumDuration": 27,
+        "distance": 30,
+        "cumDistance": 30,
+        "fromCoordsIndex": 0,
+        "toCoordsIndex": 5,
+        "properties": {
+          "INDOOR_TYPE": "PLATFORM_WAY",
+          "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "Außenrampe abwärts zur Ebene -1",
+        "coord": [
+          5278519,
+          801021
+        ],
+        "skyDirection": 183,
+        "duration": 55,
+        "cumDuration": 82,
+        "distance": 61,
+        "cumDistance": 92,
+        "fromCoordsIndex": 5,
+        "toCoordsIndex": 6,
+        "properties": {
+          "FLOOR_LEVEL_CHANGE_DIRECTION": "DOWN",
+          "OUTDOOR_TYPE": "OUTDOOR_RAMP"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "Fußweg im Gebäude",
+        "coord": [
+          5278617,
+          801015
+        ],
+        "skyDirection": 183,
+        "duration": 37,
+        "cumDuration": 120,
+        "distance": 42,
+        "cumDistance": 134,
+        "fromCoordsIndex": 6,
+        "toCoordsIndex": 12,
+        "properties": {
+          "INDOOR_TYPE": "BUILDING_WAY",
+          "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "",
+        "coord": [
+          5278663,
+          800990
+        ],
+        "skyDirection": 272,
+        "duration": 7,
+        "cumDuration": 127,
+        "distance": 8,
+        "cumDistance": 142,
+        "fromCoordsIndex": 12,
+        "toCoordsIndex": 13,
+        "properties": {
+          "OUTDOOR_TYPE": "HIKING_TRAIL",
+          "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "Treppe aufwärts zur Ebene 0",
+        "coord": [
+          5278662,
+          800977
+        ],
+        "skyDirection": 272,
+        "duration": 37,
+        "cumDuration": 164,
+        "distance": 8,
+        "cumDistance": 150,
+        "fromCoordsIndex": 13,
+        "toCoordsIndex": 14,
+        "properties": {
+          "FLOOR_LEVEL_CHANGE_DIRECTION": "UP",
+          "FLOOR_LEVEL_DIFFERENCE": "1",
+          "INDOOR_TYPE": "STAIRS"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "",
+        "coord": [
+          5278662,
+          800964
+        ],
+        "skyDirection": 272,
+        "duration": 5,
+        "cumDuration": 170,
+        "distance": 6,
+        "cumDistance": 156,
+        "fromCoordsIndex": 14,
+        "toCoordsIndex": 15,
+        "properties": {
+          "OUTDOOR_TYPE": "HIKING_TRAIL"
+        }
+      },
+      {
+        "turnDirection": "LEFT",
+        "manoeuvre": "TURN",
+        "name": "Am Südbahnhof",
+        "coord": [
+          5278658,
+          800954
+        ],
+        "skyDirection": 290,
+        "duration": 28,
+        "cumDuration": 199,
+        "distance": 32,
+        "cumDistance": 188,
+        "fromCoordsIndex": 15,
+        "toCoordsIndex": 18,
+        "properties": {
+          "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "RIGHT",
+        "manoeuvre": "TURN",
+        "name": "Hochlarmarkstraße",
+        "coord": [
+          5278709,
+          800953
+        ],
+        "skyDirection": 177,
+        "duration": 66,
+        "cumDuration": 266,
+        "distance": 74,
+        "cumDistance": 263,
+        "fromCoordsIndex": 18,
+        "toCoordsIndex": 24,
+        "properties": {
+          "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "STRAIGHT",
+        "manoeuvre": "CONTINUE",
+        "name": "Hochlarmarkstraße",
+        "coord": [
+          5278727,
+          800834
+        ],
+        "skyDirection": 262,
+        "duration": 0,
+        "cumDuration": 266,
+        "distance": 1,
+        "cumDistance": 264,
+        "fromCoordsIndex": 24,
+        "toCoordsIndex": 26,
+        "properties": {
+         "TRACK_ILLUMINATED": "true"
+        }
+      },
+      {
+        "turnDirection": "UNKNOWN",
+        "manoeuvre": "ENTER",
+        "name": "Einstieg Niederflurbus",
+        "coord": [
+          5278716,
+          800830
+        ],
+        "skyDirection": 0,
+        "duration": 0,
+        "cumDuration": 266,
+        "distance": 0,
+        "cumDistance": 264,
+        "fromCoordsIndex": 26,
+        "toCoordsIndex": 26
+      }
+    ],
+    "interchange": {
+      "desc": "Fussweg",
+      "type": 100,
+      "coords": [...]
+    },
+  }
   ```
 </details>
