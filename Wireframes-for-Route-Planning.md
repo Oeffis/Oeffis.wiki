@@ -4,11 +4,11 @@
 
 Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sich das Burger Menu und das App Logo. Darunter beginnt der eigentliche Routenplaner. 
 
-Es gibt eine Map die zunächst noch keine Punkte auf der Karte anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
+Es gibt eine Map die zu jeder Zeit mindestens den aktuellen Standort anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
 
-Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielort. Als Startort kann der aktuelle Standort des Benutzers gewählt werden. Dann wird dieser auf der Karte angezeigt. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). 
+Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielort. Als Startort kann der aktuelle Standort des Benutzers gewählt werden. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). 
 
-Nach Eingabe der Orte werden beide auf der Karte dargestellt und mit einer geraden Linie verbunden. Erst dann ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. 
+Nach Eingabe der Orte werden beide als Pins auf der Karte dargestellt und mit einer geraden Linie verbunden. Das Bild innerhalb des Pins passt sich an den Typen des Ortes an. Erst nach Auswahl von Star- und Zielpunkt ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. Auch das ist er nach Eingabe von Start- und Zielort verfügbar. 
 
 TODO: Auf Englisch umschreiben
 
@@ -21,9 +21,13 @@ TODO: Auf Englisch umschreiben
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/d30bd99c-1108-4ba5-a223-f1356cb3b03e">
 
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+Nachdem im Routenplaner auf das Eingabefeld für den Start- oder Zielort getippt wurde öffnet sich das Modal. Es legt sich über die gesamte Anwendung und überdeckt so auch den Banner. Mit einem Tippen auf das Kreuz oder auf Zurück soll das Modal verlassen werden und der Benutzer zurück zum Routenplaner kommen. Beim Eintippen eines Ortes erscheint eine Auswahlliste mit möglichen Orten und konkreten Haltestellen. Diese erhalten das ihnen zugeordnete Icon / Image, das auch als Pin festgelegt ist. Es gibt die Möglichkeit innerhalb der Auswahlliste einen Ort per Tippen als Favoriten zu markieren oder als Favorit zu löschen. Des Weiteren können sich (wie viele?) die Orte auf der Karte angezeigt werden um sie geografisch besser einordnen zu können. Mit der Auswahl eines Ortes in der Auswahlliste oder auf der Karte kommt der Benutzer wieder zurück zum Routenplaner und der ausgewählte Ort wird in das entsprechende Feld eingetragen. 
+
+TODO: Herausfinden wie viele Orte auf der Karte maximal angezeigt werden.
+TODO: Wie wird die Map nun endgültig aufgerufen?
+TODO: aus dem Bild die Icons entfernen
+TODO: Wie kommt man von der Karte wieder zurück zum Modal?
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
