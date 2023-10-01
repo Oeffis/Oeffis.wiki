@@ -32,20 +32,16 @@ TODO: Wie kommt man von der Karte wieder zurück zum Modal?
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Available Routes</h2>
 
 <img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/3e56f76e-99b9-465d-b0d6-19631a0f7546">
 
+Die Verfügbaren Routen erscheinen wenn der Button zur Suche nach Routen gedrückt wurde. Es erscheint eine Liste, die alle möglichen Verbindungen vom angegebenen Start zum Ziel enthält. Angegeben wird die Uhrzeit mit der die Route startet und die erwartete Ankunftszeit. Daneben befindet sich die Dauer der gesamten Route in Minuten. Des Weiteren befindet sich dort auch eine Kurzansicht der verwendeten Verkehrsmittel. Um zurück zum Routenplaner zu gelangen befindet sich ein weiterer Abschnitt unter dem Banner, der einen Button enthält. Die Kreise symbolisieren, dass sich der Benutzer auf der ersten von zwei Seiten befindet. Mit einem Tippen auf den zweiten Kreis oder mit dem Wischen von rechts nach links auf einer der Routen gelangt der Benutzer zur zweiten Seite, die die [Selected Route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#route-selected) im Detail darstellt. Bei einem Tippen auf eine Route bekommt der Benutzer zur [Selected Route]((https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#route-selected)) eine Kartendarstellung. 
+
+TODO: Soll die Dauer in Minuten angegeben werden oder in Stunden und Minuten? Stunden und Minuten wären besser.
+TODO: Sollen alle Verkehrsmittel aufgelistet werden?
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -63,7 +59,7 @@ TODO: Wie kommt man von der Karte wieder zurück zum Modal?
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h2 align="center">Route Selected</h2>
+<h2 align="center">Selected Route</h2>
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/ef447704-40a8-41d1-a5b7-d83b7b0418ad">
 
