@@ -51,5 +51,8 @@ TODO: Sollen alle Verkehrsmittel aufgelistet werden?
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/ef447704-40a8-41d1-a5b7-d83b7b0418ad">
 
+Wird eine Route per Tippen ausgewählt öffnet sich eine Karte mit dem aktuellen Standort sowie dem Start- und Zielpunkt der aktuellen Route, die durch eine Linie miteinander verbunden sind. Mit dem Wischen nach rechts auf der ausgewählten Route werden die Routendetails geöffnet und die Karte minimiert. Die Ansicht aus der Liste wird um einen detaillierten Routenablauf ergänzt. Zu sehen ist der Startpunkt sowie die Uhrzeit zu der die Route beginnt bzw. das erste Verkehrsmittel abfährt und ggf. das dazugehörige Gleis. Stationen und Orte werden außerdem durch einen Kreis dargestellt. Zwischen ihnen wird immer das verwendete Verkehrsmittel angezeigt, das durch ein Icon / Image dargestellt wird. Zusätzlich gibt es die Informationen zur Bezeichnung des Verkehrsmittels und der Endstation, sowie die Zeit der Abfahrt, der Ankunft und der gesamten Fahrzeit mit diesem Verkehrsmittel. Über der ausgewählten Route befindet sich wieder eine Navigation. Mit dem Button links gelangt der Benutzer zurück zum Routenplaner. Über den Button rechts wird die Live Navigation gestartet. Ganz unten im Bildschirm befindet sich die Möglichkeit diese spezielle Route mit Zeiten unter Favoriten zu speichern oder aus den Favoriten zu löschen. 
 
-
+TODO: Welche Routendetails werden angezeigt, wenn keine Route ausgewählt wurde, aber das Fester über den runden Button geöffnet wird? Die erste Route?
+TODO: Wireframe aktualisieren, Linien in der Detailansicht durchgehend.
+TODO: Warum haben wir Abfahrt doppelt?
