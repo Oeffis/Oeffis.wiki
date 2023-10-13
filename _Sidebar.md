@@ -24,6 +24,10 @@
 * [[2023 05 02: Project Management Tools (Meeting)]]
 * [[2023 04 25: Exposé, General Conditions (Meeting)]]
 
+# Styling
+* [[Wireframes for Route Planning]]
+* [[Wireframes for Live Navigation]]
+
 # Organisation
 
 * [[Time Tracking]]
