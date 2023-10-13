@@ -2,14 +2,13 @@
 
 <img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/b5cd7c5e-6478-486e-aba6-4df49889bcec">
 
+The Route Planner represents the startpage of Öffis. On the topside of the startpage the banner is displayed and it consists of the burger menu and the app logo. Underneath the banner the Route Planner is located. 
 
-Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sich das Burger Menu und das App Logo. Darunter beginnt der eigentliche Routenplaner. 
+There is a map which at least displayes the current location of the user. Underneath of it the Route Planner Component appears which has a date-time component to adjust the date and time of (arrival and) departure. By default it contains the current time and date. 
 
-Es gibt eine Map die zu jeder Zeit mindestens den aktuellen Standort anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
+Furthermore there are two input fields located to enter the starting and ending point of the route. There is the posibility to swap both locations at any time by tapping on the button on the right. By tapping on one of the two input fields a [modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal) opens. As soon as there is an input in the input field the user can delete it with the cross on the right side. Besides that the location entered will be displayed on the map as pin. 
 
-Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielpunkt. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). Sobald eine Eingabe erfolgt ist, kann diese mithilfe der Kreuz-Schaltfläche entfernt werden. Außerdem erscheint der auswählte Punkt als Pin auf der Karte. 
-
-Nach Eingabe beider Orte werden die beiden Pins mit einer geraden, unterbrochenen Linie verbunden. Das Bild innerhalb der Pins passt sich an den Typen des Ortes an. Erst nach Auswahl von Star- und Zielpunkt ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. Auch das ist erst nach Eingabe von Start- und Zielort verfügbar. 
+After entering both locations their pins will be connected through a straight, interrupted line. The icon inside of the pins matches the type of the selected location. Only after selecting a starting and ending point there is the possibility to add this route to favorites. If this route already is a favorite the heart button is filled and by tapping the route will be removed from favorites. By tapping the button with the lens right next to it the user starts the search for suitable routes and [available routes](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) will be displayed. This is also locked until both starting and ending point are entered. 
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
