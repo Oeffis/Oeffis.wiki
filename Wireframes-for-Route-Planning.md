@@ -1,6 +1,7 @@
 <h2 align="center">Startseite</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/63cb03d5-435b-4e5b-96f6-1038fd793a25">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/b5cd7c5e-6478-486e-aba6-4df49889bcec">
+
 
 Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sich das Burger Menu und das App Logo. Darunter beginnt der eigentliche Routenplaner. 
 
@@ -13,7 +14,6 @@ Nach Eingabe der Orte werden beide als Pins auf der Karte dargestellt und mit ei
 TODO: Auf Englisch umschreiben
 TODO: Im Text aufnehmen, dass die Kreuze nur zum Löschen der Eingabe sind und sie nicht angezeigt werden, wenn das Textfeld leer ist.
 
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
