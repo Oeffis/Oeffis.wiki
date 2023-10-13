@@ -24,9 +24,9 @@ TODO: Auf Englisch umschreiben
 Nachdem im Routenplaner auf das Eingabefeld für den Start- oder Zielort getippt wurde öffnet sich das Modal. Es legt sich über die gesamte Anwendung und überdeckt so auch den Banner. Mit einem Tippen auf das Kreuz oder auf Zurück soll das Modal verlassen werden und der Benutzer zurück zum Routenplaner kommen. Beim Eintippen eines Ortes erscheint eine Auswahlliste mit möglichen Orten und konkreten Haltestellen. Diese erhalten das ihnen zugeordnete Icon / Image, das auch als Pin festgelegt ist. Es gibt die Möglichkeit innerhalb der Auswahlliste einen Ort per Tippen als Favoriten zu markieren oder als Favorit zu löschen. Des Weiteren können sich (wie viele?) die Orte auf der Karte angezeigt werden um sie geografisch besser einordnen zu können. Mit der Auswahl eines Ortes in der Auswahlliste oder auf der Karte kommt der Benutzer wieder zurück zum Routenplaner und der ausgewählte Ort wird in das entsprechende Feld eingetragen. 
 
 TODO: Herausfinden wie viele Orte auf der Karte maximal angezeigt werden.
-TODO: Wie wird die Map nun endgültig aufgerufen?
+TODO: Wie wird die Map nun endgültig aufgerufen? --> Floating Button
 TODO: aus dem Bild die Icons entfernen
-TODO: Wie kommt man von der Karte wieder zurück zum Modal?
+TODO: Wie kommt man von der Karte wieder zurück zum Modal? --> Floating Button
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -39,8 +39,8 @@ TODO: Wie kommt man von der Karte wieder zurück zum Modal?
 
 Die Verfügbaren Routen erscheinen wenn der Button zur Suche nach Routen gedrückt wurde. Es erscheint eine Liste, die alle möglichen Verbindungen vom angegebenen Start zum Ziel enthält. Angegeben wird die Uhrzeit mit der die Route startet und die erwartete Ankunftszeit. Daneben befindet sich die Dauer der gesamten Route in Minuten. Des Weiteren befindet sich dort auch eine Kurzansicht der verwendeten Verkehrsmittel. Um zurück zum Routenplaner zu gelangen befindet sich ein weiterer Abschnitt unter dem Banner, der einen Button enthält. Die Kreise symbolisieren, dass sich der Benutzer auf der ersten von zwei Seiten befindet. Mit einem Tippen auf den zweiten Kreis oder mit dem Wischen von rechts nach links auf einer der Routen gelangt der Benutzer zur zweiten Seite, die die [Selected Route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#selected-route) im Detail darstellt. Bei einem Tippen auf eine Route bekommt der Benutzer zur [Selected Route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#selected-route) eine Kartendarstellung. 
 
-TODO: Soll die Dauer in Minuten angegeben werden oder in Stunden und Minuten? Stunden und Minuten wären besser.
-TODO: Sollen alle Verkehrsmittel aufgelistet werden?
+TODO: Soll die Dauer in Minuten angegeben werden oder in Stunden und Minuten? Stunden und Minuten wären besser. --> Stunden & Minuten
+TODO: Sollen alle Verkehrsmittel aufgelistet werden? --> Ja
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -54,5 +54,7 @@ TODO: Sollen alle Verkehrsmittel aufgelistet werden?
 Wird eine Route per Tippen ausgewählt öffnet sich eine Karte mit dem aktuellen Standort sowie dem Start- und Zielpunkt der aktuellen Route, die durch eine Linie miteinander verbunden sind. Mit dem Wischen nach rechts auf der ausgewählten Route werden die Routendetails geöffnet und die Karte minimiert. Die Ansicht aus der Liste wird um einen detaillierten Routenablauf ergänzt. Zu sehen ist der Startpunkt sowie die Uhrzeit zu der die Route beginnt bzw. das erste Verkehrsmittel abfährt und ggf. das dazugehörige Gleis. Stationen und Orte werden außerdem durch einen Kreis dargestellt. Zwischen ihnen wird immer das verwendete Verkehrsmittel angezeigt, das durch ein Icon / Image dargestellt wird. Zusätzlich gibt es die Informationen zur Bezeichnung des Verkehrsmittels und der Endstation, sowie die Zeit der Abfahrt, der Ankunft und der gesamten Fahrzeit mit diesem Verkehrsmittel. Über der ausgewählten Route befindet sich wieder eine Navigation. Mit dem Button links gelangt der Benutzer zurück zum Routenplaner. Über den Button rechts wird die Live Navigation gestartet. Ganz unten im Bildschirm befindet sich die Möglichkeit diese spezielle Route mit Zeiten unter Favoriten zu speichern oder aus den Favoriten zu löschen. 
 
 TODO: Welche Routendetails werden angezeigt, wenn keine Route ausgewählt wurde, aber das Fester über den runden Button geöffnet wird? Die erste Route?
+Ist keine Route ausgewählt werden die Radio Buttons nicht angezeigt, erst wenn etwas ausgewählt wurde
+Swipen führt dazu, dass die bereits ausgewählte Route in Detailansicht angezeigt wird. Oder beim Klick auf den Radio Button oder beim erneuten Klick auf das selcted Item.
 TODO: Wireframe aktualisieren, Linien in der Detailansicht durchgehend.
-TODO: Warum haben wir Abfahrt doppelt?
+TODO: Warum haben wir Abfahrt doppelt? --> geklärt
