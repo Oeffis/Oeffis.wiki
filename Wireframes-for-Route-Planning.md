@@ -13,6 +13,7 @@ Nach Eingabe beider Orte werden die beiden Pins mit einer geraden, unterbrochene
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
 
