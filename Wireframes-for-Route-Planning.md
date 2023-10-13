@@ -14,8 +14,6 @@ TODO: Auf Englisch umschreiben
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center" >Modal</h2> 
 
