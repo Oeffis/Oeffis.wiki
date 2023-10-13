@@ -7,12 +7,9 @@ Der Routen Planer ist die Startseite der Öffis App. Oben im Banner befindet sic
 
 Es gibt eine Map die zu jeder Zeit mindestens den aktuellen Standort anzeigt. Darunter befindet sich die Route Planner Component. Dieser enthält die Möglichkeit ein Datum und eine Uhrzeit auszuwählen. Standardmäßig wird die aktuelle Zeit eingestellt. 
 
-Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielort. Als Startort kann der aktuelle Standort des Benutzers gewählt werden. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). 
+Des Weiteren befinden sich dort zwei Eingabefelder für den Start- und den Zielpunkt. Zu jeder Zeit können die beiden Orte mit Hilfe des Buttons auf der rechten Seite getauscht werden. Beim Tippen auf eine der beiden Schaltflächen öffnet sich ein [Modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal). Sobald eine Eingabe erfolgt ist, kann diese mithilfe der Kreuz-Schaltfläche entfernt werden. Außerdem erscheint der auswählte Punkt als Pin auf der Karte. 
 
-Nach Eingabe der Orte werden beide als Pins auf der Karte dargestellt und mit einer geraden Linie verbunden. Das Bild innerhalb des Pins passt sich an den Typen des Ortes an. Erst nach Auswahl von Star- und Zielpunkt ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. Auch das ist er nach Eingabe von Start- und Zielort verfügbar. 
-
-TODO: Auf Englisch umschreiben
-TODO: Im Text aufnehmen, dass die Kreuze nur zum Löschen der Eingabe sind und sie nicht angezeigt werden, wenn das Textfeld leer ist.
+Nach Eingabe beider Orte werden die beiden Pins mit einer geraden, unterbrochenen Linie verbunden. Das Bild innerhalb der Pins passt sich an den Typen des Ortes an. Erst nach Auswahl von Star- und Zielpunkt ist es möglich die Route zu den Favoriten hinzuzufügen. Ist sie bereits als Favorit vorgemerkt wird das Herz ausgefüllt und kann durch erneutes Tippen wieder aus den Favoriten entfernt werden. Mit dem Button rechts daneben wird die Suche nach geeigneten Routen gestartet und [verfügbare Routen](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) angezeigt. Auch das ist erst nach Eingabe von Start- und Zielort verfügbar. 
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
