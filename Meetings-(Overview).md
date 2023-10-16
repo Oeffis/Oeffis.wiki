@@ -2,7 +2,9 @@ Overview of Meetings.
 
 | Date         | Topic                                  | Link      | Time spent |
 |--------------|----------------------------------------|-----------|------------------|
+| 04.10.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 12.09.2023   | Sprint Review and Planung.             | -         | 1 hour |
+| 28.08.2023   | Presentation (Current State)           | -         | 1 hour |
 | 22.08.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 01.08.2023   | Sprint Review and Planung.             | -         | 2 hours |
 | 11.07.2023   | Sprint Review and Planung.             | -         | 2 hours |
@@ -25,13 +27,14 @@ Projekt Weeklys (each 30 minutes)
 * 20.06.2023
 * 27.06.2023
 * 04.07.2023
-* 04.07.2023
 * 18.07.2023
 * 25.07.2023
-* 04.07.2023
-* 04.07.2023
 * 08.08.2023
 * 15.08.2023
+* 29.08.2023
+* 05.09.2023
+* 19.09.2023
+* 26.09.2023
 
 ***
 
