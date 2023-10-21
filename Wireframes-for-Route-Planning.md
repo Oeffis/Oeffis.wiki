@@ -18,15 +18,8 @@ After entering both locations their pins will be connected through a straight, i
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/a9e6d587-278e-4faf-99b3-79022b780be3">
 
-Nachdem im Routenplaner auf das Eingabefeld für den Start- oder Zielort getippt wurde öffnet sich das Modal. Es legt sich über die gesamte Anwendung und überdeckt so auch den Banner. Mit einem Tippen auf das Kreuz oder auf Zurück soll das Modal verlassen werden und der Benutzer zurück zum Routenplaner kommen. Beim Eintippen eines Ortes erscheint eine Auswahlliste mit möglichen Orten und konkreten Haltestellen. Diese erhalten das ihnen zugeordnete Icon / Image, das auch als Pin festgelegt ist. Es gibt die Möglichkeit innerhalb der Auswahlliste einen Ort per Tippen als Favoriten zu markieren oder als Favorit zu löschen. Des Weiteren können sich (wie viele?) die Orte auf der Karte angezeigt werden um sie geografisch besser einordnen zu können. Mit der Auswahl eines Ortes in der Auswahlliste oder auf der Karte kommt der Benutzer wieder zurück zum Routenplaner und der ausgewählte Ort wird in das entsprechende Feld eingetragen. 
+Nachdem im Routenplaner auf das Eingabefeld für den Start- oder Zielort getippt wurde öffnet sich das Modal. Es legt sich über die gesamte Anwendung und überdeckt so auch den Banner. Mit einem Tippen auf das Kreuz oder auf Zurück soll das Modal verlassen werden und der Benutzer zurück zum Routenplaner kommen. Beim Eintippen eines Ortes erscheint eine Auswahlliste mit möglichen Orten und konkreten Haltestellen. Diese erhalten das ihnen zugeordnete Icon / Image, das auch als Pin festgelegt ist. Es gibt die Möglichkeit innerhalb der Auswahlliste einen Ort per Tippen als Favoriten zu markieren oder aus den Favoriten zu entfernen. Des Weiteren können die Ergebnisse der Liste auf der Karte angezeigt werden um sie geografisch besser einordnen zu können. Das geschieht mit Hilfe des floating Buttons. In der Kartenansicht lässt sich dieser ebenfalls bedienen, um zurück zur Auswahlliste zu gelangen. Es besteht ebenfalls die Möglichkeit die Eingabe zu ändern bzw. zu löschen. Mit der Auswahl eines Ortes in der Auswahlliste oder auf der Karte kommt der Benutzer wieder zurück zum Routenplaner und der ausgewählte Ort wird in das entsprechende Feld eingetragen. 
 
-TODO: Herausfinden wie viele Orte auf der Karte maximal angezeigt werden.
-TODO: Wie wird die Map nun endgültig aufgerufen? --> Floating Button
-TODO: aus dem Bild die Icons entfernen
-TODO: Wie kommt man von der Karte wieder zurück zum Modal? --> Floating Button
-
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
