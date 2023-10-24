@@ -21,7 +21,7 @@ TODO: Allein farbliche Kodierung der aktuellen Position in der Live Navigation i
 
 <h2 align="center">Adjust Route</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/4a190313-b2c5-4ccb-bde4-a0c4606a4d9b">
+<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/4a190313-b2c5-4ccb-bde4-a0c4606a4d9b">
 
 Wenn eine schnellere Route als die angetretene ausgerechnet wird, wird der Benutzer darüber informiert. In dem Dialog steht der Grund für das Finden einer schnelleren Route, z. B. wenn ein Zug Verspätung hat. Für die Alternativroute werden Verkehrsmittel sowie Umstiegsorte angezeigt. Mit Bestätigen wird die Live Navigation abgebrochen und direkt für die andere Route neu gestartet. Mit Abbrechen verbleibt der Benutzer bei seiner vorigen Route. Es gibt keine Möglichkeit zur vorigen Route zurückzukehren, nachdem der Wechsel bestätigt wurde.
 
