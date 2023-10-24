@@ -4,8 +4,7 @@
 
 In the live navigation are remaining travel duration and expected time of arrival displayed in a foldable section. Below that there is the representation of route details from [selected route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#selected-route). A color gradient is added to display which parts of the route were already visited. In addition the unvisited stations and unused vehicles are displayed in a lighter color. To [stop the navigation](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Live-Navigation#stop-navigation) there is a button at the bottom of the display. 
 
-TODO: Allein farbliche Kodierung der aktuellen Position in der Live Navigation ist schwach.
-
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
