@@ -27,6 +27,7 @@
 # Styling
 * [[Wireframes for Route Planning]]
 * [[Wireframes for Live Navigation]]
+* [[Wireframes for Favorites]]
 
 # Organisation
 
