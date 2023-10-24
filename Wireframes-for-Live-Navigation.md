@@ -35,6 +35,7 @@ Wenn eine schnellere Route als die angetretene ausgerechnet wird, wird der Benut
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
+<p>&nbsp;</p>
 
 <h2 align="center">Stop Navigation</h2>
 
