@@ -3,7 +3,7 @@ Overview of Meetings.
 | Date         | Topic                                  | Link      | Time spent |
 |--------------|----------------------------------------|-----------|------------------|
 | 24.10.2023   | Sprint Review and Planning.            | -         | 1,5 hour  |
-| 24.10.2023   | Presentation (Current State)           | - [[https://docs.google.com/presentation/d/1bXZpcpfaEXG5B-JzxmzgPB_aNhV8KVNpwoqgLquM1SI/edit#slide=id.p]]        | 1 hour |
+| 24.10.2023   | Presentation (Current State)           | - [[https://docs.google.com/presentation/d/1bXZpcpfaEXG5B-JzxmzgPB_aNhV8KVNpwoqgLquM1SI]]        | 1 hour |
 | 04.10.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 12.09.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 28.08.2023   | Presentation (Current State)           | -         | 1 hour |
