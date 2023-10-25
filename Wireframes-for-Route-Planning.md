@@ -2,14 +2,16 @@
 
 <img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/b5cd7c5e-6478-486e-aba6-4df49889bcec">
 
-The Route Planner represents the startpage of Öffis. On the topside of the startpage the banner is displayed and it consists of the burger menu and the app logo. Underneath the banner the Route Planner is located. 
+The **Route Planner** represents the startpage of Öffis. On the topside of the startpage the **banner** is displayed and it consists of the [burger menu](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#burger-menu) and the app logo. Underneath the banner the Route Planner is located. 
 
-There is a map which at least displayes the current location of the user. Underneath of it the Route Planner Component appears which has a date-time component to adjust the date and time of (arrival and) departure. By default it contains the current time and date. 
+There is a **map** which at least displayes the current location of the user. Underneath of it the Route Planner Component appears which has a **date-time component** to adjust the date and time of (arrival and) departure. By default it contains the current time and date. 
 
-Furthermore there are two input fields located to enter the starting and ending point of the route. There is the posibility to swap both locations at any time by tapping on the button on the right. By tapping on one of the two input fields a [modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal) opens. As soon as there is an input in the input field the user can delete it with the "x" on the right side. Besides that the location entered will be displayed on the map as pin. 
+Furthermore there are two **input fields** located to enter the starting and ending point of the route. There is the posibility to swap both locations at any time by tapping on the button on the right. By tapping on one of the two input fields a [modal](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#modal) opens. As soon as there is an input in the input field the user can delete it with the "x" on the right side. Besides that the location entered will be displayed on the **map** as pin. 
 
-After entering both locations their pins will be connected through a straight, interrupted line. The icon inside of the pins matches the type of the selected location. Only after selecting a starting and ending point there is the possibility to add this route to favorites. If this route already is a favorite the heart button is filled and by tapping the route will be removed from favorites. By tapping the button with the lens right next to it the user starts the search for suitable routes and [available routes](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) will be displayed. This is also locked until both starting and ending point are entered. 
+After entering both locations their pins will be connected through a straight, interrupted line. The icon inside of the pins matches the type of the selected location. Only after selecting a starting and ending point there is the possibility to **add** this route **to favorites**. If this route already is a favorite the heart button is filled and by tapping the route will be removed from favorites. By tapping the button with the lens right next to it the user starts the **search** for suitable routes and [available routes](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#available-routes) will be displayed. This is also locked until both starting and ending point are entered. 
 
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
