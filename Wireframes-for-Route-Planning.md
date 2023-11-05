@@ -1,6 +1,6 @@
 <h2 align="center">Route Planner</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/b5cd7c5e-6478-486e-aba6-4df49889bcec">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/9381208e-f225-4b4c-b320-20737ef5518b">
 
 The **Route Planner** represents the startpage of Öffis. On the topside of the startpage the **banner** is displayed which consists of the [burger menu](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#burger-menu) and the app logo. Underneath the banner the Route Planner is located. 
 
@@ -16,7 +16,7 @@ After entering both locations their pins will be connected through a straight, i
 
 <h2 align="center" >Modal</h2> 
 
-<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/a9e6d587-278e-4faf-99b3-79022b780be3">
+<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/e2f5e4a3-215e-445f-84d0-89ed5cfe081f">
 
 After tapping on the **input field** for starting or destination point the **modal** opens which also overlays the banner. With tapping on the "x" or the back button on the phone the modal will be closed and the user is navigated back to the route planner. The **selection list** appears while typing in the input field and it contains possible locations and concrete stations. This results have their assigned icon / image which is the same as inside the pin for the map. 
 
@@ -27,7 +27,7 @@ It is possible to select a location as **favorite** or delete from favorites wit
 
 <h2 align="center">Available Routes</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/518cbabc-ee2c-4ee2-9033-c5a182120298">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/05e7a8c3-5dfe-4385-9b13-54d2ddaafc20">
 
 The possible routes appear by tapping on the search button and are displayed as **list** containing possible routes from start to destination. Each route is displayed in its own component which includes information aboute this route. It includes the departure and arrival time as well as the total duration of getting from start to destination for this specific route. Below that there are the names of used vehicles displayed. But it only shows up to three vehicles. With more vehicles the representation changes to the short form which contains the first and the last vehicle with dots in between. 
 
@@ -45,7 +45,7 @@ To get back to the route planner the user has to tap on the arrow button below t
 
 <h2 align="center">Selected Route</h2>
 
-<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/9241b11f-155f-4e1b-9f38-ac52f3084195">
+<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/482e80f1-93ca-4b5c-8afc-3e527f9ca713">
 
 Is a route selected the **map** displays the current location as well as the start and destination of the selected route which are connected with a straight line. Because of the map the navigation and the **selection list** are shifted downwards and the navigation includes two dots to represent which page of the detailed route is displayed. The **first page** is the one with the map and possible routes. By swiping from right to left or tappping on the second dot the user will be navigated to the **second page**. The map disappears and the user gets a detailed representation of his selected route in addition to the representation of the list item from the selection list on the first page. 
 
