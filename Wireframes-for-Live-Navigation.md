@@ -1,8 +1,8 @@
 <h2 align="center">Live Navigation</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/727e9ea5-9136-43dd-87ba-8378e3366867">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/cd9785bb-8061-453d-ac35-cb2dab016187">
 
-In the live navigation are remaining travel duration and expected time of arrival displayed in a foldable section. Below that there is the representation of route details from [selected route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#selected-route). A color gradient is added to display which parts of the route were already visited. In addition the unvisited stations and unused vehicles are displayed in a lighter color. To [stop the navigation](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Live-Navigation#stop-navigation) there is a button at the bottom of the display. 
+In the live navigation are remaining travel duration and expected time of arrival displayed in a foldable section. Below that there is the representation of route details from [selected route](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#selected-route). A color gradient and outline are added to display which parts of the route were already visited. In addition the unvisited stations and unused vehicles are displayed in a lighter color. The progress is show by increasing the gradient from location to vehicle and not calculated more detailed. To [stop the navigation](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Live-Navigation#stop-navigation) there is a button at the bottom of the page. After the navigation ends the button text switches and by tapping on it the user will be directly navigated back to the [route planner](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#route-planner).
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -43,4 +43,4 @@ If there is a faster route then the selected the user will be informed with a no
 
 <img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/3c4d2910-e33b-4409-8d12-d9aace5d7eae">
 
-With tapping on cancel navigation a dialog appears to confirm stopping the current navigation. After confirming the user is navigated back to the route planner. With rejecting the user remains with the current live navigation and the dialog is closed. 
+With tapping on cancel navigation a dialog appears to confirm stopping the current navigation. After confirming the user is navigated back to the [route planner](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#route-planner). With rejecting the user remains with the current [live navigation](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Live-Navigation#live-navigation) and the dialog will be closed. 
