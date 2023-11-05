@@ -14,7 +14,6 @@ The burger menu is the navigation to get to the [route planner](https://github.c
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Favorite Stations</h2>
 
@@ -24,7 +23,6 @@ There are three pages for favorites because it is possible to add a station/loca
 
 TODO: Herzen ausfüllen, Wireframes eindeutschen
 
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -58,7 +56,6 @@ A favorite route does not contain the time and date of the journey. The user can
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Favorite Journeys</h2>
 
@@ -68,7 +65,6 @@ Favorite journeys are routes that includes time and date from planning the route
 
 TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. Was soll durchsuchbar sein? 
 
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
