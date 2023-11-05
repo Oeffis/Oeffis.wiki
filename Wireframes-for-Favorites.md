@@ -55,7 +55,6 @@ A favorite route does not contain the time and date of the journey. The user can
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Favorite Journeys</h2>
 
@@ -78,7 +77,6 @@ TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. W
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Notifications</h2>
 
@@ -86,7 +84,6 @@ TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. W
 
 If a favorite is selected it can be used in the [route planner](). Stations can be used as start or destionation. A route or journey is added into the route planner without further adjustments.
 
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
