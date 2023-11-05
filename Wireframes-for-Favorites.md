@@ -15,9 +15,6 @@ The burger menu is the navigation to get to the [route planner](https://github.c
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Favorite Stations</h2>
 
@@ -39,10 +36,6 @@ TODO: Herzen ausfüllen, Wireframes eindeutschen
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Favorite Routes</h2>
 
@@ -50,7 +43,6 @@ TODO: Herzen ausfüllen, Wireframes eindeutschen
 
 A favorite route does not contain the time and date of the journey. The user can save starting and end point of a route and use this as base for planning a route by tapping on the list entry and accepting the following [dialog](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#notifications). By searching through the list entries the user can type starting or ending point to find a specific route. With swiping from right to left the user will be navigated to the third page which displays [favorite journeys](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#favorite-journeys).
 
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -91,20 +83,13 @@ TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. W
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Notifications</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/5d1807a4-68b4-44a8-a3bc-7c0eef624b61">
+<img src="https://github.com/Oeffis/Oeffis/assets/65868918/5d1807a4-68b4-44a8-a3bc-7c0eef624b61">
 
 If a favorite is selected it can be used in the [route planner](). Stations can be used as start or destionation. A route or journey is added into the route planner without further adjustments.
 
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
