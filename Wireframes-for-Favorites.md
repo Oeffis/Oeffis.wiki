@@ -19,7 +19,7 @@ The burger menu is the navigation to get to the [route planner](https://github.c
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/427f26e0-f337-4032-b387-91d1e40015a8">
 
-There are three pages for favorites because it is possible to add a station/location to favorites, a route with and without time and date. In all three pages there is the possibility to search through the list of favorites. The first page includes stations/locations. They are displayed in a list of components which include the name of the station and the according icon. With tapping on the heart symbol the station will be deleted from favorites and is not longer displayed in the list. Therefore the user must accept the upcoming [warning](). By tapping on a list entry a [dialog](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#notifications) appears to use the station for planning a route. With swiping from right to left the second page will be displayed which includes [favorite routes](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#favorite-routes).
+There are three pages for favorites because it is possible to add a station/location to favorites, a route with and without time and date. In all three pages there is the possibility to search through the list of favorites. The first page includes stations/locations. They are displayed in a list of components which include the name of the station and the according icon. With tapping on the heart symbol the station will be deleted from favorites and is not longer displayed in the list. Therefore the user must accept the upcoming [warning](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#delete-favorite). By tapping on a list entry a [dialog](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#notifications) appears to use the station for planning a route. With swiping from right to left the second page will be displayed which includes [favorite routes](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#favorite-routes).
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -59,7 +59,7 @@ A favorite route does not contain the time and date of the journey. The user can
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/e51faa4f-755e-4e4c-a26e-5b7829f1a77b">
 
-Favorite journeys are routes that includes time and date from planning the route when the user added it to favorites. They are ordered by date and time in descending order. A single list entry consists of the departure and arrival time, as well as the used vehicles in shortform and the possibility to delete the journey from favorites.
+Favorite journeys are routes that includes time and date from planning the route when the user added it to favorites. They are ordered by date and time in descending order. A single list entry consists of the departure and arrival time, as well as the used vehicles in shortform and the possibility to [delete](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#delete-favorite) the journey from favorites.
 
 TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. Was soll durchsuchbar sein? 
 
@@ -86,7 +86,7 @@ If a favorite is selected it can be used in the [route planner](). Stations can 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h2 align="center">Delete Favorite</h2>
+<h2 align="center">Delete Favorit</h2>
 
 <img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/129dab76-ad41-4589-bf62-bbd29a3f7e97">
 
