@@ -41,7 +41,6 @@ The first route is preselected because the user can swipe from right to left to 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <h2 align="center">Selected Route</h2>
 
