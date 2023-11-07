@@ -57,11 +57,9 @@ A favorite route does not contain the time and date of the journey. The user can
 
 <h2 align="center">Favorite Journeys</h2>
 
-<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/e51faa4f-755e-4e4c-a26e-5b7829f1a77b">
+<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/dbe0a392-7474-4852-931c-a1e29b8d14fb">
 
-Favorite journeys are routes that includes time and date from planning the route when the user added it to favorites. They are ordered by date and time in descending order. A single list entry consists of the departure and arrival time, as well as the used vehicles in shortform and the possibility to [delete](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#delete-favorite) the journey from favorites.
-
-TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. Was soll durchsuchbar sein? 
+Favorite journeys are routes that includes time and date from planning the route when the user added it to favorites. They are ordered by date and time in descending order. A single list entry consists of the departure and arrival time, as well as the start and destination and the possibility to [delete](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#delete-favorite) the journey from favorites.
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -79,7 +77,7 @@ TODO: es ist ungünstig, dass bei journeys Start und Ziel nicht sichtbar sind. W
 
 <h2 align="center">Notifications</h2>
 
-<img src="https://github.com/Oeffis/Oeffis/assets/65868918/5fb58f81-8897-445a-a838-e5f374185f0d">
+<img src="https://github.com/Oeffis/Oeffis/assets/65868918/38a5ad40-31e7-433e-9e67-802c2487ce3b">
 
 If a favorite is selected it can be used in the [route planner](). Stations can be used as start or destionation. A route or journey is added into the route planner without further adjustments.
 
