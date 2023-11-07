@@ -1,6 +1,6 @@
 <h2 align="center">Route Planner</h2>
 
-<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/9381208e-f225-4b4c-b320-20737ef5518b">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/bb393b42-6d59-4d89-a2ca-584322462883">
 
 The **Route Planner** represents the startpage of Öffis. On the topside of the startpage the **banner** is displayed which consists of the [burger menu](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Favorites#burger-menu) and the app logo. Underneath the banner the Route Planner is located. 
 
@@ -16,7 +16,7 @@ After entering both locations their pins will be connected through a straight, i
 
 <h2 align="center" >Modal</h2> 
 
-<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/e2f5e4a3-215e-445f-84d0-89ed5cfe081f">
+<img align="right" src="https://github.com/Oeffis/Oeffis/assets/65868918/c127b492-16d3-4939-a4cc-8550c107127e">
 
 After tapping on the **input field** for starting or destination point the **modal** opens which also overlays the banner. With tapping on "Abbrechen" or the back button on the phone the modal will be closed and the user is navigated back to the [route planner](https://github.com/Oeffis/Oeffis/wiki/Wireframes-for-Route-Planning#route-planner). The **selection list** appears while typing in the input field and it contains possible locations and concrete stations. This results have their assigned icon / image which is the same as inside the pin for the map. Without typing the list contains all favorite locations. 
 
