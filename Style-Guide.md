@@ -100,12 +100,11 @@ The size of icons will be automaitcally adjusted by font-size of buttons or text
 
 For more specific adjustments set the font-size.
 
-
 <h2>Light-Mode</h2>
 
-<img src="https://github.com/Oeffis/Oeffis/assets/65868918/dde70f1e-7494-4c65-b24c-cbb9d9012f52">
+<img src="https://github.com/Oeffis/Oeffis/assets/65868918/6472a8e3-331f-4330-9432-2e95f13aef4a">
 
 
 <h2>Dark-Mode</h2>
 
-<img src="https://github.com/Oeffis/Oeffis/assets/65868918/c39ac5b4-58b9-4f5f-b30c-e07a18eb26c6">
+<img src="https://github.com/Oeffis/Oeffis/assets/65868918/5dfee0ae-111c-4e50-a8a0-2202102dc39f">
