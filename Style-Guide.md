@@ -93,7 +93,7 @@ Usage: `<ion-icon name="swap-vertical"></ion-icon>`
 
 
 <h2>Icon-Size</h2>
-The size of icons will be automaitcally adjusted by font-size of buttons or text. The specific sizes should be oriented by the wireframes. An icon can be sized as small or large.  
+The size of icons will be automatically adjusted by font-size of buttons or text. The specific sizes should be oriented by the wireframes. An icon can be sized as small or large.  
 
 `<ion-icon size="small"></ion-icon>`  
 `<ion-icon size="large"></ion-icon>`
