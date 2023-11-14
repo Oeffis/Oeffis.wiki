@@ -22,7 +22,7 @@ We use the default Ionic font:
 
 All used icons from Iconic will be listed here sorted alphabetically. 
 
-<h3>Calender</h3>
+<h3>Calendar</h3>
 <img src="https://github.com/Oeffis/Oeffis/assets/65868918/07bae2ca-5dbb-4e7a-99db-d61f7f284d3c">
 
 Usage: `<ion-icon name="calendar-clear-outline></ion-icon>`
