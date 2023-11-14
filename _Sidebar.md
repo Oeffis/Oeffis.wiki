@@ -25,6 +25,7 @@
 * [[2023 04 25: Exposé, General Conditions (Meeting)]]
 
 # Styling
+* [[Style Guide]]
 * [[Wireframes for Route Planning]]
 * [[Wireframes for Live Navigation]]
 * [[Wireframes for Favorites]]
