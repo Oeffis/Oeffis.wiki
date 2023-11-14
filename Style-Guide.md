@@ -1,6 +1,6 @@
 <h2>Navigation</h2>
  
-**[Font-Family](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#font-family) &nbsp; • &nbsp; [Font-Size](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#font-size)&nbsp; • &nbsp; [Icons](https://github.com/Oeffis/Oeffis/wiki/_new#icons)&nbsp; • &nbsp; [Icon-Size](https://github.com/Oeffis/Oeffis/wiki/_new#icon-size)&nbsp; • &nbsp; [Light-Mode](https://github.com/Oeffis/Oeffis/wiki/_new#light-mode)&nbsp; • &nbsp; [Dark-Mode](https://github.com/Oeffis/Oeffis/wiki/_new#dark-mode)**
+**[Font-Family](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#font-family) &nbsp; • &nbsp; [Font-Size](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#font-size)&nbsp; • &nbsp; [Icons](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#icons)&nbsp; • &nbsp; [Icon-Size](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#icon-size)&nbsp; • &nbsp; [Light-Mode](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#light-mode)&nbsp; • &nbsp; [Dark-Mode](https://github.com/Oeffis/Oeffis/wiki/Style-Guide#dark-mode)**
 
 This entry should be a guide for frontend developers to style the UI.  
 It includes general styling information. For more concrete information look at the wireframes as orientation.
