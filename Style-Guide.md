@@ -102,9 +102,37 @@ For more specific adjustments set the font-size.
 
 <h2>Light-Mode</h2>
 
-<img src="https://github.com/Oeffis/Oeffis/assets/65868918/6472a8e3-331f-4330-9432-2e95f13aef4a">
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/6472a8e3-331f-4330-9432-2e95f13aef4a">
 
+Primary Color: #439468  
 
-<h2>Dark-Mode</h2>
+Secondary Color: #71AD8C  
 
-<img src="https://github.com/Oeffis/Oeffis/assets/65868918/5dfee0ae-111c-4e50-a8a0-2202102dc39f">
+Tertiary Color: #A9FFF2  
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<h2 align="center">Dark-Mode</h2>
+
+<img align="left" src="https://github.com/Oeffis/Oeffis/assets/65868918/2965b1f9-4b0e-4567-ab31-177cb43a1ee0">
+
+Primary Color: #156237  
+
+Secondary Color: #439468  
+
+Tertiary Color: #547676  
