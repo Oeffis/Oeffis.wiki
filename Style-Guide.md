@@ -46,7 +46,7 @@ Usage: `<ion-icon name="heart-outline"></ion-icon>`
 <h3>List</h3>
 <img src="https://github.com/Oeffis/Oeffis/assets/65868918/42a52876-e7c5-4965-9ee3-fb591adc5219">
 
-Usage: `<ion-icon name="render-outline"></ion-icon>`
+Usage: `<ion-icon name="reader-outline"></ion-icon>`
 <p>&nbsp;</p>
 
 
