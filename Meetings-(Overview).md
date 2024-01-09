@@ -46,8 +46,10 @@ Projekt Weeklys (each 30 minutes)
 * 21.11.2023
 * 05.12.2023
 * 12.12.2023
+* 19.12.2023
+* 09.01.2024
 
-Total count: 20
+Total count: 22
 
 ***
 
