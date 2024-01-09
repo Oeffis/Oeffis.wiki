@@ -2,7 +2,7 @@ Overview of Meetings.
 
 | Date         | Topic                                  | Link      | Time spent |
 |--------------|----------------------------------------|-----------|------------------|
-| 28.11.2023   | Short discussion about the final documentation           | -         | 0,5 hours |
+| 28.11.2023   | Short discussion about final documentation           | -         | 0,5 hours |
 | 28.11.2023   | Presentation (Current State)           | -         | 1 hour |
 | 14.11.2023   | Sprint Review and Planning.            | -         | 1 hour  |
 | 24.10.2023   | Sprint Review and Planning.            | -         | 1,5 hours  |
