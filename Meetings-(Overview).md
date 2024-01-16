@@ -3,8 +3,8 @@ Overview of Meetings.
 | Date         | Topic                                  | Link      | Time spent |
 |--------------|----------------------------------------|-----------|------------------|
 
-| 28.11.2023   | Discussion about final documentation, elevator pitch and poster           | -         | 1 hour |
-| 28.11.2023   | Short discussion about final documentation           | -         | 0,5 hours |
+| 16.01.2024   | Discussion about final documentation, elevator pitch and poster           | -         | 1 hour |
+| 09.01.2024   | Short discussion about final documentation           | -         | 0,5 hours |
 | 28.11.2023   | Presentation (Current State)           | -         | 1 hour |
 | 14.11.2023   | Sprint Review and Planning.            | -         | 1 hour  |
 | 24.10.2023   | Sprint Review and Planning.            | -         | 1,5 hours  |
