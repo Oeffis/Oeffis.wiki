@@ -4,6 +4,7 @@ Overview of Meetings.
 |--------------|----------------------------------------|-----------|------------------|
 | 16.01.2024   | Discussion about final documentation, elevator pitch and poster           | -         | 1 hour |
 | 09.01.2024   | Short discussion about final documentation           | -         | 0,5 hours |
+| 12.12.2023   | Sprint Review and Planning.            | -         | 0,5 hours |
 | 28.11.2023   | Presentation (Current State)           | -         | 1 hour |
 | 14.11.2023   | Sprint Review and Planning.            | -         | 1 hour  |
 | 24.10.2023   | Sprint Review and Planning.            | -         | 1,5 hours  |
@@ -43,15 +44,18 @@ Projekt Weeklys (each 30 minutes)
 * 26.09.2023
 * 10.10.2023
 * 17.10.2023
-* 31.10.2023
-* 07.11.2023
-* 21.11.2023
+* 31.10.2023 (vor Ort)
+* 07.11.2023 (vor Ort)
+* 21.11.2023 (vor Ort)
+* 28.11.2023 (vor Ort)
 * 05.12.2023
-* 12.12.2023
-* 19.12.2023
-* 09.01.2024
+* 19.12.2023 (vor Ort)
+* 09.01.2024 (vor Ort)
+* 16.01.2024 (vor Ort)
+* 23.01.2024 (vor Ort)
+* 30.01.2024 (vor Ort)
 
-Total count: 22
+Total count: 25
 
 ***
 
