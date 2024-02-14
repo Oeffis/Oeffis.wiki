@@ -5,13 +5,13 @@ Overview of Meetings.
 | 16.01.2024   | Discussion about final documentation, elevator pitch and poster           | -         | 1 hour |
 | 09.01.2024   | Short discussion about final documentation           | -         | 0,5 hours |
 | 12.12.2023   | Sprint Review and Planning.            | -         | 0,5 hours |
-| 28.11.2023   | Presentation (Current State)           | -         | 1 hour |
+| 28.11.2023   | Presentation (Current State)           | [[https://docs.google.com/presentation/d/1UZFHA8cMYao3ZXNzl1PfxY3jHj1jAbfsK0pb5pwza_E/edit?usp=sharing]]         | 1 hour |
 | 14.11.2023   | Sprint Review and Planning.            | -         | 1 hour  |
 | 24.10.2023   | Sprint Review and Planning.            | -         | 1,5 hours  |
-| 24.10.2023   | Presentation (Current State)           | - [[https://docs.google.com/presentation/d/1bXZpcpfaEXG5B-JzxmzgPB_aNhV8KVNpwoqgLquM1SI]]        | 1 hour |
+| 24.10.2023   | Presentation (Current State)           | - [[https://docs.google.com/presentation/d/1bXZpcpfaEXG5B-JzxmzgPB_aNhV8KVNpwoqgLquM1SI/edit?usp=sharing]]        | 1 hour |
 | 04.10.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 12.09.2023   | Sprint Review and Planung.             | -         | 1 hour |
-| 28.08.2023   | Presentation (Current State)           | -         | 1 hour |
+| 28.08.2023   | Presentation (Current State)           | https://docs.google.com/presentation/d/17h_s5BQGoFqfzZXbaM5f2Qhc0SI0ijCY2EICgO-Iqts/edit?usp=sharing         | 1 hour |
 | 22.08.2023   | Sprint Review and Planung.             | -         | 1 hour |
 | 01.08.2023   | Sprint Review and Planung.             | -         | 2 hours |
 | 11.07.2023   | Sprint Review and Planung.             | -         | 2 hours |
