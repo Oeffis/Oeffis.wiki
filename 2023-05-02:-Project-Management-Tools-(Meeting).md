@@ -16,3 +16,5 @@
     * Deployment?
     * What else...?
 * Organisation (Artifacts, Process, Mapping in GitHub) 
+
+Presentation: [[https://docs.google.com/presentation/d/1g6YsgtGpI4wP5SL2H32dnUdLQ6W_28IzAzcRfzp75bI/edit?usp=sharing]]
